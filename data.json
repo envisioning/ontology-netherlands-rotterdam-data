@@ -58,7 +58,7 @@
     "language": "nl",
     "updated_at": "2026-12-23T18:00:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-0.5 -0.5 46 46\" fill=\"none\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M12.1127 39.1843L6.24464 42.6263C5.62994 43.0172 4.92147 43.2357 4.19337 43.2589C3.46528 43.2822 2.74432 43.1092 2.10597 42.7583C1.46762 42.4073 0.935337 41.8912 0.564843 41.264C0.194349 40.6368 -0.000737518 39.9215 2.09521e-06 39.1931C0.00988449 38.4787 0.206712 37.7794 0.57089 37.1647C0.935068 36.5501 1.45389 36.0415 2.07571 35.6898L12.1127 29.7779L22.3248 35.5584L38.4662 26.1345C39.1125 25.7224 39.8631 25.5036 40.6295 25.5039C41.5293 25.5028 42.4041 25.8004 43.1166 26.35C43.8291 26.8995 44.339 27.67 44.5664 28.5406C44.7938 29.4113 44.7259 30.3327 44.3732 31.1605C44.0205 31.9884 43.4031 32.6757 42.6177 33.1148L22.3248 44.9998L12.1127 39.1843Z\" fill=\"#009CD6\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M12.1126 27.3529L6.24458 30.7949C5.59563 31.2082 4.84191 31.427 4.07253 31.4255C3.17483 31.4251 2.30253 31.1275 1.5918 30.5791C0.881082 30.0307 0.371945 29.2624 0.14388 28.3941C-0.0841852 27.5259 -0.0183424 26.6065 0.331129 25.7797C0.6806 24.9528 1.29403 24.2649 2.07565 23.8234L12.1126 17.929L22.3247 23.7007L38.4662 14.3031C38.9262 14.0305 39.4355 13.8512 39.9648 13.7755C40.4942 13.6997 41.0333 13.7289 41.5513 13.8615C42.0694 13.994 42.5563 14.2274 42.9842 14.5481C43.4121 14.8688 43.7726 15.2707 44.0452 15.7307C44.3178 16.1908 44.4971 16.7 44.5729 17.2294C44.6486 17.7587 44.6194 18.2978 44.4868 18.8159C44.3543 19.334 44.121 19.8208 43.8002 20.2487C43.4795 20.6766 43.0777 21.0371 42.6176 21.3097L22.3247 33.1684L12.1126 27.3529Z\" fill=\"#009CD6\"/><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M32.5895 5.82424L38.4662 2.36473C38.9263 2.09214 39.4355 1.91284 39.9649 1.83706C40.4942 1.76128 41.0333 1.79051 41.5514 1.92308C42.0695 2.05564 42.5563 2.28895 42.9842 2.60967C43.4121 2.9304 43.7727 3.33226 44.0452 3.79232C44.3178 4.25238 44.4971 4.76163 44.5729 5.29098C44.6487 5.82034 44.6195 6.35943 44.4869 6.87749C44.3543 7.39555 44.121 7.88242 43.8003 8.31032C43.4796 8.73821 43.0777 9.09874 42.6176 9.37133L32.5895 15.2481L22.3773 9.46767L6.24463 18.8653C5.62875 19.2536 4.92002 19.4697 4.19226 19.4911C3.46449 19.5125 2.7443 19.3384 2.10667 18.9869C1.46903 18.6355 0.937276 18.1195 0.566766 17.4927C0.196256 16.866 0.000541476 16.1514 0 15.4233C0.0098824 14.7089 0.20671 14.0096 0.570888 13.395C0.935065 12.7803 1.45389 12.2718 2.07571 11.92L22.3773 0L32.5895 5.82424Z\" fill=\"#009CD6\"/></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>@media(prefers-reduced-motion:no-preference){svg[data-forma] > g{animation:spawn .56s cubic-bezier(.36,.05,.16,1) both}}@keyframes spawn{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(125% at 50% 50%)}}</style><g style=\"animation-delay:0ms\"><path d=\"M5 0H7v1H5Z\"/></g><g style=\"animation-delay:45ms\"><path d=\"M3 1H12v1H3Z\"/></g><g style=\"animation-delay:90ms\"><path d=\"M2 2H11v1H2Z\"/></g><g style=\"animation-delay:135ms\"><path d=\"M0 3H5v1H0ZM7 3H10v1H7Z\"/></g><g style=\"animation-delay:180ms\"><path d=\"M0 4H3v1H0ZM9 4H12v1H9Z\"/></g><g style=\"animation-delay:225ms\"><path d=\"M2 5H5v1H2ZM7 5H12v1H7Z\"/></g><g style=\"animation-delay:270ms\"><path d=\"M0 6H10v1H0Z\"/></g><g style=\"animation-delay:315ms\"><path d=\"M0 7H12v1H0Z\"/></g><g style=\"animation-delay:360ms\"><path d=\"M2 8H12v1H2Z\"/></g><g style=\"animation-delay:405ms\"><path d=\"M1 9H10v1H1Z\"/></g><g style=\"animation-delay:450ms\"><path d=\"M0 10H8v1H0Z\"/></g><g style=\"animation-delay:495ms\"><path d=\"M5 11H7v1H5Z\"/></g></svg>",
   "translations": {
     "nl": {
       "The Port Authority develops, runs and secures the port of Rotterdam, from the Maasvlakte to Dordrecht. This map links outside changes to the parts of the port they touch. It also says which of the four futures of the port each change points to. That last step is our reading.": "Het Havenbedrijf ontwikkelt, beheert en beveiligt de haven van Rotterdam, van de Maasvlakte tot Dordrecht. Deze kaart koppelt veranderingen van buiten aan de delen van de haven die ze raken. Ze zegt ook naar welke van de vier toekomsten van de haven elke verandering wijst. Die laatste stap is onze lezing.",
@@ -6924,15 +6924,6 @@
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
-      "explainer_text": {
-        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
-        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
-      },
-      "description": [
-        "These platforms continuously scan multiple media channels, including social networks, messaging apps, news outlets, and forums, to identify patterns of coordinated influence campaigns. Core techniques involve network analysis for synchronized posting, natural language processing for narrative propagation, and machine learning models trained to recognize inauthentic activity. They distinguish organic discourse from orchestrated campaigns designed to manipulate opinion, sow discord, or undermine trust.",
-        "This capability allows defense and government organizations to detect influence operations early, before narratives become entrenched. It also supports counter-messaging strategies, such as pre-exposing populations to weakened disinformation to build resilience. Foreign interference campaigns have amplified divisions and undermined electoral integrity in democratic processes, making these platforms increasingly relevant.",
-        "Early deployments are primarily within military intelligence and national security agencies. Research institutions and technology companies are developing parallel systems for studying information warfare. Notably, in February 2026, NATO NCIA selected a consortium to build an Information Environment Assessment Capability, integrating media monitoring, narrative intelligence, and trend detection."
-      ],
       "history": [
         {
           "level": 1,
@@ -7083,6 +7074,450 @@
         }
       ]
     },
+    "tech:post-quantum-cryptography-41018b06-963b-47f8-98a6-10cae2661d6f": {
+      "level": 9,
+      "explainer": "post-quantum-cryptography",
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1978-04-15",
+          "event": "R. J. McEliece (JPL) described a public-key cryptosystem based on algebraic coding theory, the origin of code-based PQC.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ipnpr.jpl.nasa.gov/progress_report/42-44/44N.html",
+            "title": "A Public-Key Cryptosystem Based On Algebraic Coding Theory (DSN Progress Report 42-44)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2014-08",
+          "event": "Bos, Costello, Naehrig and Stebila built a ring-LWE key exchange into TLS cipher suites in OpenSSL and benchmarked it against ECDH with the Apache web server, as a lattice-based post-quantum handshake.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.microsoft.com/en-us/research/publication/post-quantum-key-exchange-for-the-tls-protocol-from-the-ring-learning-with-errors-problem/",
+            "title": "Post-quantum Key Exchange for the TLS Protocol from the Ring Learning with Errors Problem"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-07",
+          "event": "Google ran the CECPQ1 experiment (NewHope plus X25519) in Chrome with Google servers and measured latency, finding no unexpected impediment to deployment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.imperialviolet.org/2016/11/28/cecpq1.html",
+            "title": "CECPQ1 results"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-04-08",
+          "event": "OpenSSH 9.0 made the hybrid Streamlined NTRU Prime + x25519 key exchange the default in ssh and sshd.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.openssh.org/txt/release-9.0",
+            "title": "OpenSSH 9.0 release notes"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10",
+          "event": "Hybrid X25519MLKEM768 is on by default in Chrome, Firefox, Go, OpenSSL and Apple OSes, and a majority of human traffic to Cloudflare uses post-quantum key exchange.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.cloudflare.com/pq-2025",
+            "title": "The state of the post-quantum Internet in 2025"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "U.S. National Institute of Standards and Technology will recommend new guidelines in 2021 to help organizations transition to new cryptography standards.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Updating Post-Quantum Cryptography Standards",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-348"
+        },
+        {
+          "year": 2022,
+          "statement": "Quantum computing poses a serious risk to current cryptography standards, as they are able to solve much more complex problems than what classical computers can tackle today.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Updating Post-Quantum Cryptography Standards",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-441"
+        },
+        {
+          "year": 2023,
+          "statement": "Q-day: the day quantum computers break the internet.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-447"
+        },
+        {
+          "year": 2023,
+          "statement": "Postquantum Cryptography: innovation trigger, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-006"
+        },
+        {
+          "year": 2024,
+          "statement": "Experts predict that quantum computers, which could mature within five to 20 years, will have significant implications for cybersecurity because of their ability to break existing encryption methods and digital signatures.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2025-005"
+        },
+        {
+          "year": 2024,
+          "statement": "Deloitte predicts that the number of companies, and the dollars spent, working on implementing post quantum cryptography standards will quadruple in 2025 compared with 2023.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2025-016"
+        },
+        {
+          "year": 2024,
+          "statement": "“Q-Day” refers to the threshold when quantum computers can crack traditional internet-securing encryption protocols.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-485"
+        },
+        {
+          "year": 2025,
+          "statement": "The emergence of quantum computing presents new opportunities.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-137"
+        },
+        {
+          "year": 2025,
+          "statement": "While white hat teams attempt to break encryption, other researchers are working on developing quantum-safe cryptography to replace the widely-used encryption methods that secure much of today’s digital information.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
+        }
+      ]
+    },
+    "tech:post-quantum-cryptography-4392a6e4-3c15-4c2d-8ccf-0ea3e766b86c": {
+      "level": 9,
+      "explainer": "post-quantum-cryptography",
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1978-04-15",
+          "event": "R. J. McEliece (JPL) described a public-key cryptosystem based on algebraic coding theory, the origin of code-based PQC.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ipnpr.jpl.nasa.gov/progress_report/42-44/44N.html",
+            "title": "A Public-Key Cryptosystem Based On Algebraic Coding Theory (DSN Progress Report 42-44)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2014-08",
+          "event": "Bos, Costello, Naehrig and Stebila built a ring-LWE key exchange into TLS cipher suites in OpenSSL and benchmarked it against ECDH with the Apache web server, as a lattice-based post-quantum handshake.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.microsoft.com/en-us/research/publication/post-quantum-key-exchange-for-the-tls-protocol-from-the-ring-learning-with-errors-problem/",
+            "title": "Post-quantum Key Exchange for the TLS Protocol from the Ring Learning with Errors Problem"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-07",
+          "event": "Google ran the CECPQ1 experiment (NewHope plus X25519) in Chrome with Google servers and measured latency, finding no unexpected impediment to deployment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.imperialviolet.org/2016/11/28/cecpq1.html",
+            "title": "CECPQ1 results"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-04-08",
+          "event": "OpenSSH 9.0 made the hybrid Streamlined NTRU Prime + x25519 key exchange the default in ssh and sshd.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.openssh.org/txt/release-9.0",
+            "title": "OpenSSH 9.0 release notes"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10",
+          "event": "Hybrid X25519MLKEM768 is on by default in Chrome, Firefox, Go, OpenSSL and Apple OSes, and a majority of human traffic to Cloudflare uses post-quantum key exchange.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.cloudflare.com/pq-2025",
+            "title": "The state of the post-quantum Internet in 2025"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "U.S. National Institute of Standards and Technology will recommend new guidelines in 2021 to help organizations transition to new cryptography standards.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Updating Post-Quantum Cryptography Standards",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-348"
+        },
+        {
+          "year": 2022,
+          "statement": "Quantum computing poses a serious risk to current cryptography standards, as they are able to solve much more complex problems than what classical computers can tackle today.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Updating Post-Quantum Cryptography Standards",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-441"
+        },
+        {
+          "year": 2023,
+          "statement": "Q-day: the day quantum computers break the internet.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-447"
+        },
+        {
+          "year": 2023,
+          "statement": "Postquantum Cryptography: innovation trigger, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-006"
+        },
+        {
+          "year": 2024,
+          "statement": "Experts predict that quantum computers, which could mature within five to 20 years, will have significant implications for cybersecurity because of their ability to break existing encryption methods and digital signatures.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2025-005"
+        },
+        {
+          "year": 2024,
+          "statement": "Deloitte predicts that the number of companies, and the dollars spent, working on implementing post quantum cryptography standards will quadruple in 2025 compared with 2023.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2025-016"
+        },
+        {
+          "year": 2024,
+          "statement": "“Q-Day” refers to the threshold when quantum computers can crack traditional internet-securing encryption protocols.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-485"
+        },
+        {
+          "year": 2025,
+          "statement": "The emergence of quantum computing presents new opportunities.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-137"
+        },
+        {
+          "year": 2025,
+          "statement": "While white hat teams attempt to break encryption, other researchers are working on developing quantum-safe cryptography to replace the widely-used encryption methods that secure much of today’s digital information.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
+        }
+      ]
+    },
+    "tech:post-quantum-cryptography-5303cdca-7bb4-4bb0-b60c-9494fe70e585": {
+      "level": 9,
+      "explainer": "post-quantum-cryptography",
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1978-04-15",
+          "event": "R. J. McEliece (JPL) described a public-key cryptosystem based on algebraic coding theory, the origin of code-based PQC.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ipnpr.jpl.nasa.gov/progress_report/42-44/44N.html",
+            "title": "A Public-Key Cryptosystem Based On Algebraic Coding Theory (DSN Progress Report 42-44)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2014-08",
+          "event": "Bos, Costello, Naehrig and Stebila built a ring-LWE key exchange into TLS cipher suites in OpenSSL and benchmarked it against ECDH with the Apache web server, as a lattice-based post-quantum handshake.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.microsoft.com/en-us/research/publication/post-quantum-key-exchange-for-the-tls-protocol-from-the-ring-learning-with-errors-problem/",
+            "title": "Post-quantum Key Exchange for the TLS Protocol from the Ring Learning with Errors Problem"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-07",
+          "event": "Google ran the CECPQ1 experiment (NewHope plus X25519) in Chrome with Google servers and measured latency, finding no unexpected impediment to deployment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.imperialviolet.org/2016/11/28/cecpq1.html",
+            "title": "CECPQ1 results"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-04-08",
+          "event": "OpenSSH 9.0 made the hybrid Streamlined NTRU Prime + x25519 key exchange the default in ssh and sshd.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.openssh.org/txt/release-9.0",
+            "title": "OpenSSH 9.0 release notes"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10",
+          "event": "Hybrid X25519MLKEM768 is on by default in Chrome, Firefox, Go, OpenSSL and Apple OSes, and a majority of human traffic to Cloudflare uses post-quantum key exchange.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.cloudflare.com/pq-2025",
+            "title": "The state of the post-quantum Internet in 2025"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "U.S. National Institute of Standards and Technology will recommend new guidelines in 2021 to help organizations transition to new cryptography standards.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Updating Post-Quantum Cryptography Standards",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-348"
+        },
+        {
+          "year": 2022,
+          "statement": "Quantum computing poses a serious risk to current cryptography standards, as they are able to solve much more complex problems than what classical computers can tackle today.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Updating Post-Quantum Cryptography Standards",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-441"
+        },
+        {
+          "year": 2023,
+          "statement": "Q-day: the day quantum computers break the internet.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-447"
+        },
+        {
+          "year": 2023,
+          "statement": "Postquantum Cryptography: innovation trigger, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-006"
+        },
+        {
+          "year": 2024,
+          "statement": "Experts predict that quantum computers, which could mature within five to 20 years, will have significant implications for cybersecurity because of their ability to break existing encryption methods and digital signatures.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2025-005"
+        },
+        {
+          "year": 2024,
+          "statement": "Deloitte predicts that the number of companies, and the dollars spent, working on implementing post quantum cryptography standards will quadruple in 2025 compared with 2023.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2025-016"
+        },
+        {
+          "year": 2024,
+          "statement": "“Q-Day” refers to the threshold when quantum computers can crack traditional internet-securing encryption protocols.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-485"
+        },
+        {
+          "year": 2025,
+          "statement": "The emergence of quantum computing presents new opportunities.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-137"
+        },
+        {
+          "year": 2025,
+          "statement": "While white hat teams attempt to break encryption, other researchers are working on developing quantum-safe cryptography to replace the widely-used encryption methods that secure much of today’s digital information.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
+        }
+      ]
+    },
     "tech:supply-chain-digital-twins-7a4bf360-94b8-4279-9ce7-81ced54fe73b": {
       "level": 7,
       "explainer": "supply-chain-digital-twins",
@@ -7220,18 +7655,54 @@
         }
       ]
     },
+    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
+      "level": 8,
+      "explainer": "autonomous-rail-operations-ato",
+      "explainer_text": {
+        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
+        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
+      },
+      "description": [
+        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
+        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
+        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
+          "confidence": "low",
+          "source": {
+            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
+            "title": "Alstom demonstrates retrofitted remote-controlled train"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-02",
+          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
+          "confidence": "high",
+          "source": {
+            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
+            "title": "Rio Tinto operates first fully autonomous test train"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-18",
+          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
+            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+          }
+        }
+      ]
+    },
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
-      "explainer_text": {
-        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
-        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
-      },
-      "description": [
-        "These platforms offer integrated security for systems that combine digital control with physical processes, where cyber threats can lead to direct physical harm. They monitor both IT networks and operational technology (OT) systems, such as industrial control systems and SCADA, to detect anomalies, identify threats, and coordinate responses across both domains. Utilizing AI and machine learning, these platforms can identify attack patterns, correlate events between IT and OT, and automate threat responses while ensuring the safe operation of physical processes.",
-        "The technology addresses the specific security challenges of cyber-physical systems, where digital attacks can cause physical damage, safety hazards, or service disruptions. Unlike traditional IT security, these platforms account for the physical consequences of attacks and the distinct requirements of OT. They bridge this gap by providing unified protection that understands both the digital and physical aspects of the systems they secure.",
-        "At TRL 6, these platforms are being deployed in various applications, though integration and effectiveness are still developing. Challenges include the complexity of integrating IT and OT security, ensuring responses do not compromise safety, detecting sophisticated attacks, and managing system diversity. As cyber-physical systems become more prevalent and attacks increase, robust security becomes essential for protecting critical infrastructure and industrial systems."
-      ],
       "history": [
         {
           "level": 3,
@@ -7691,57 +8162,62 @@
         }
       ]
     },
-    "tech:digital-freight-marketplaces-and-dynamic-pricing-6c4c9df4-21c8-4cfb-abe8-765c99360023": {
-      "level": 9,
-      "explainer": "digital-freight-marketplaces-and-dynamic-pricing",
+    "tech:post-quantum-cryptography-pqc-bb2f7caf-9362-4b1c-884f-68970a7b0757": {},
+    "tech:green-ammonia-for-export-and-shipping-fuel-5f0f5092-ab9f-4604-af18-41094a0a9ddc": {
+      "level": 6,
+      "explainer": "green-ammonia-for-export-and-shipping-fuel",
       "explainer_text": {
-        "headline": "An algorithm matches shippers with carriers and prices each load as the market moves.",
-        "caption": "Shippers get instant quotes, and smart contracts automate booking, payment and documents."
+        "headline": "Green ammonia is being developed to give ammonia two new jobs: carrying hydrogen exports and fuelling ships.",
+        "caption": "Existing ammonia transport gives it a base, but Australian efforts are still early and global rules for net-zero shipping fuels keep being deferred."
       },
       "description": [
-        "Digital freight marketplaces are online platforms that directly connect shippers with carriers, replacing traditional brokerage models with algorithmic matching and dynamic pricing. These systems aggregate freight demand and supply, using algorithms to optimize pairings based on factors like route, timing, and cargo specifics. Dynamic pricing adjusts rates in real-time according to market conditions, while smart contracts automate booking, payment, and documentation processes.",
-        "These platforms address long-standing inefficiencies in the freight industry, such as information asymmetry and market fragmentation. By providing price transparency and instant quoting, they enable shippers to find better rates and capacity more quickly. For carriers, especially smaller ones, marketplaces offer access to a wider customer base and reduce administrative burdens. The automation of transactions minimizes errors and speeds up settlements, while the data generated aids in network-wide optimization and asset utilization.",
-        "The technology has seen significant adoption, particularly in full-truckload shipping, with several platforms handling substantial transaction volumes. While traditional brokerage still dominates for complex shipments, digital marketplaces are increasingly integrated with other supply chain systems and exploring advanced features like predictive analytics. Their role as essential logistics infrastructure is solidifying, driving efficiency and better asset utilization across global supply chains."
+        "Green ammonia is being developed for dual purposes: as a carrier for hydrogen exports and as a fuel for maritime shipping. The existing global infrastructure for ammonia transport provides a foundation for its use in these applications. As of late 2026, several Australian initiatives are focused on producing green ammonia for export markets, particularly to Japan and Korea, supported by Australia's Guarantee of Origin scheme.",
+        "Despite these developments, the technology's adoption remains in the project stage. For instance, a significant project anticipated final investment decisions in 2027, with construction planned for 2028. A key impediment to broader deployment is the slow pace of international regulatory alignment. Decisions on frameworks for net-zero shipping fuels have been repeatedly deferred by the International Maritime Organization (IMO), with discussions set to continue into 2027, highlighting the challenges in establishing a clear regulatory path for green ammonia as a shipping fuel."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1998-07-14",
-          "event": "IBM filed a patent for an electronic exchange where carriers post asks (capacity, minimum price) and shippers post bids (load, price), and a clearinghouse matches them by double auction.",
-          "confidence": "medium",
+          "reached_on": "1976-04",
+          "event": "An APL-linked report described ocean thermal plant-ships making ammonia at sea from renewable power for delivery to the US.",
+          "confidence": "high",
           "source": {
-            "url": "https://patents.google.com/patent/US6035289",
-            "title": "US6035289A - Method and apparatus for electronic trading of carrier cargo capacity"
+            "url": "https://www.osti.gov/biblio/7294627",
+            "title": "Maritime and construction aspects of ocean thermal energy conversion (OTEC) plant ships: detailed report"
           }
         },
         {
-          "level": 7,
-          "reached_on": "2000-10",
-          "event": "FreightWise began a controlled launch of an internet truckload exchange: shippers bid on carrier-posted capacity, with online settlement and payment guarantee.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.truckinginfo.com/news/freightwise-exchange-debuts-on-web",
-            "title": "FreightWise exchange debuts on web"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2004-02",
-          "event": "uShip launched an online freight marketplace where shippers post loads, carriers place competing bids, and the deal and payment are completed online.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ttnews.com/articles/itech-striking-freight-deals-online",
-            "title": "iTECH: Striking Freight Deals Online"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2024-11",
-          "event": "Several suppliers offer automated matching, instant booking and automated tendering and acceptance (Uber Freight, C.H. Robinson, RXO, Parade, Flexport/Convoy, Transfix); Uber Freight reported about $1.27B freight gross bookings in Q4 2024.",
+          "level": 6,
+          "reached_on": "2013",
+          "event": "The University of Minnesota's West Central Research and Outreach Center brought online a wind-powered ammonia pilot plant using electrolytic hydrogen (built for fertiliser).",
           "confidence": "low",
           "source": {
-            "url": "https://www.logisticsmgmt.com/article/2024_digital_freight_matching_roundtable_evolving_for_a_digitized_future/technology",
-            "title": "2024 Digital Freight Matching Roundtable: Evolving for a digitized future"
+            "url": "https://issues.org/wind-ammonia-minnesota-kagan-reese/",
+            "title": "Harvesting Minnesota's Wind Twice"
+          }
+        }
+      ]
+    },
+    "tech:logistics-control-tower-platforms-5a0df4b0-2e6f-4d1f-a5b0-5c3037af1b2d": {
+      "level": 7,
+      "explainer": "logistics-control-tower-platforms",
+      "explainer_text": {
+        "headline": "A control tower merges siloed logistics data and flags potential disruptions before teams have to react.",
+        "caption": "Teams can focus on the critical exceptions, which speeds up resolution and reduces costly delays."
+      },
+      "description": [
+        "Logistics control tower platforms act as central command centers for global supply chains, integrating data from various sources like TMS, ERP, WMS, and IoT sensors. This aggregation provides a unified, real-time view of operations across different carriers, modes, and regions, moving beyond siloed traditional systems.",
+        "The core value lies in shifting from reactive to proactive management. By analyzing historical data and external factors, these platforms offer predictive ETAs and automatically flag potential disruptions. This exception-based approach allows teams to focus on critical issues, accelerating problem resolution and reducing costly delays. Enhanced visibility and responsiveness are crucial for industries with just-in-time or perishable goods, leading to lower inventory costs and improved customer satisfaction.",
+        "Major logistics providers and enterprise shippers widely adopt these platforms for managing complex, global networks. They have proven essential during supply chain volatility, enabling rapid rerouting and inventory reallocation. Future developments include carbon tracking, autonomous decision-making for routine exceptions, and blockchain integration, positioning control towers as intelligent orchestration layers for more resilient and responsive supply chains."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "2003",
+          "event": "Exel puts its Logistic Control Tower (LCT) into operation on the Parcelhouse/IBM Control Tower Solution. The LCT lets Exel manage multiple providers from one hub with real-time red-flagging of deviations. Implementation began in 2003, and Alfa Laval was the first Exel customer served by it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.logisticsmanager.com/348-ground-control/",
+            "title": "Ground control"
           }
         }
       ]
@@ -7851,779 +8327,6 @@
         }
       ]
     },
-    "tech:floating-offshore-wind-b2ff761b-7add-4ccd-8387-aa02bfd7a615": {
-      "level": 8,
-      "explainer": "floating-offshore-wind",
-      "explainer_text": {
-        "headline": "A floating foundation moored to the seabed puts turbines in water too deep for fixed towers.",
-        "caption": "Semi-submersible and spar hulls built in shipyards open deep-water sites where fixed-bottom structures cannot reach."
-      },
-      "description": [
-        "South Korea is targeting 14.3 GW of offshore wind by 2030, with a significant portion planned for floating wind installations in deep waters. Major shipbuilders like HD Hyundai Heavy Industries and Samsung Heavy Industries are leveraging their extensive experience in constructing deepwater vessels and offshore platforms to develop and manufacture floating wind turbine foundations. These foundations, primarily semi-submersible and spar-type designs, are crucial for enabling wind energy generation in locations where fixed-bottom structures are not feasible due to water depth.",
-        "The manufacturing capabilities of Korean shipyards align closely with the requirements for floating wind foundations. Skills in welding large steel structures, managing complex offshore logistics, and operating heavy-lift equipment, honed over decades of shipbuilding, are directly transferable. This positions companies like HD Hyundai, with its Ulsan shipyard, to produce these foundations at a scale and potentially cost that offers a competitive advantage.",
-        "The Ulsan Floating Offshore Wind Project, a 1.5 GW development, serves as a key initiative, attracting participation from major Korean conglomerates such as SK, Hanwha, and HD Hyundai. The successful transition of these shipyards into floating wind foundation manufacturing represents a strategic diversification, providing a new revenue stream to mitigate the cyclical nature of the commercial shipbuilding industry while utilizing existing infrastructure and skilled labor."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1972",
-          "event": "William Heronemus (UMass Amherst) introduced the concept of large-scale offshore floating wind turbines.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Floating_wind_turbine",
-            "title": "Floating wind turbine"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2005",
-          "event": "Statoil/Norsk Hydro tested a 1:47 scale Hywind model in the MARINTEK ocean basin, the first tests of the offshore floating turbine design.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.sintef.no/en/sintef-group/timeline/green-world-premiere/",
-            "title": "2005: Green world premiere"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007-12",
-          "event": "Blue H Technologies deployed an 80 kW floating wind turbine prototype off Apulia, Italy, in deep water.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Floating_wind_turbine",
-            "title": "Floating wind turbine"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009-09-08",
-          "event": "Statoil's 2.3 MW Hywind Demo, grid-connected in August 2009, officially opened off Karmøy as a pilot test deployment.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hywind",
-            "title": "Hywind"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2017-10",
-          "event": "Hywind Scotland, a 30 MW floating wind farm of five 6 MW turbines, was commissioned off Peterhead by Equinor and Masdar.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hywind_Scotland",
-            "title": "Hywind Scotland"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "The development of floating offshore wind farms continue to accelerate.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Offshore Floating Wind Turbines",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-078"
-        },
-        {
-          "year": 2024,
-          "statement": "Offshore floating wind technology is growing with changes in base designs, innovative turbine configurations, and strengthened regulatory backing in the US and Europe.",
-          "verdict": null,
-          "about": {
-            "title": "Offshore Floating Wind Turbines",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-267"
-        }
-      ]
-    },
-    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
-      "level": 8,
-      "explainer": "autonomous-rail-operations-ato",
-      "explainer_text": {
-        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
-        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
-      },
-      "description": [
-        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
-        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
-        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1996",
-          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
-          "confidence": "low",
-          "source": {
-            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
-            "title": "Alstom demonstrates retrofitted remote-controlled train"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-10-02",
-          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
-          "confidence": "high",
-          "source": {
-            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
-            "title": "Rio Tinto operates first fully autonomous test train"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-05-18",
-          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
-            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
-          }
-        }
-      ]
-    },
-    "tech:hyperautomated-warehousing-753e6b58-1079-4e56-aec6-42deec241ac2": {
-      "level": 7,
-      "explainer": "hyperautomated-warehousing",
-      "explainer_text": {
-        "headline": "In a dark warehouse, stored goods travel to a robot arm, so no one has to walk the aisles.",
-        "caption": "Software coordinates storage, transport and picking around the clock, though current sites often keep a small crew for exceptions and maintenance."
-      },
-      "description": [
-        "Hyperautomated warehousing addresses escalating labor costs, space constraints, and demand for faster fulfillment through facilities where autonomous mobile robots (AMRs), automated storage and retrieval systems (AS/RS), and AI orchestration software operate without human intervention. These \"dark warehouses\" leverage sensors and spatial mapping for navigation, integrating robotic arms for picking, AMRs for transport, and AS/RS for dense storage. Machine learning algorithms continuously optimize operations based on real-time data.",
-        "The business case includes 24/7 operations, improved space utilization (potentially 40-50% reduction in footprint), higher order accuracy, and increased throughput. Enhanced visibility into inventory and operations enables predictive maintenance and dynamic workflow adjustments. Early adopters in e-commerce, grocery delivery, and 3PL are deploying these facilities, particularly for high-volume products.",
-        "While upfront capital remains substantial, declining automation costs and AI advances are broadening economic viability. Current deployments often retain small human crews for exception handling and maintenance, indicating a hybrid model may persist. The trajectory points toward systems capable of handling greater product variety and integrating with autonomous delivery, forming a foundation for autonomous supply chains."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1956-11",
-          "event": "A New Departure ad in Scientific American described a 'magic warehouse' in which electronic control received, checked, assembled, packed and shipped orders untouched by human hands. This is an early statement of the fully automated warehouse idea, with no application worked out.",
-          "confidence": "low",
-          "source": {
-            "url": "https://gizmodo.com/the-futuristic-automated-warehouse-of-1956-was-all-smil-1070624879",
-            "title": "The Futuristic Automated Warehouse of 1956 Was All Smiles"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2002",
-          "event": "Kiva's robotic warehouse technology began as diagrams and queuing-theory equations, with no physical test yet.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
-            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2008-07",
-          "event": "Kiva (then Distrobot) built its first robot models, metal boxes on wheels that moved between points, before navigation and collision detection existed.",
-          "confidence": "low",
-          "source": {
-            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
-            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2012-12",
-          "event": "Symbotic (formerly CasePick Systems) autonomous rovers converted C&S Wholesale Grocers' Newburgh, N.Y. warehouse to full automation of case storage and retrieval, with no human touch after receiving. This was the first full system working in a real warehouse.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mmh.com/article/automated_warehouse_requires_no_human_touch_after_receiving",
-            "title": "Automated warehouse requires no human touch after receiving"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-10-09",
-          "event": "JD.com announces completion of its Shanghai 'Asia No 1' warehouse with receiving, storage, packaging and sorting fully automatic, using about 1,000 robots.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://subsites.chinadaily.com.cn/jiading/2017-10/16/c_709096.htm",
-            "title": "JD.com completes first unmanned warehouse in Shanghai"
-          }
-        }
-      ]
-    },
-    "tech:post-quantum-cryptography-41018b06-963b-47f8-98a6-10cae2661d6f": {
-      "level": 9,
-      "explainer": "post-quantum-cryptography",
-      "explainer_text": {
-        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
-        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
-      },
-      "description": [
-        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
-        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
-        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1978-04-15",
-          "event": "R. J. McEliece (JPL) described a public-key cryptosystem based on algebraic coding theory, the origin of code-based PQC.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ipnpr.jpl.nasa.gov/progress_report/42-44/44N.html",
-            "title": "A Public-Key Cryptosystem Based On Algebraic Coding Theory (DSN Progress Report 42-44)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2014-08",
-          "event": "Bos, Costello, Naehrig and Stebila built a ring-LWE key exchange into TLS cipher suites in OpenSSL and benchmarked it against ECDH with the Apache web server, as a lattice-based post-quantum handshake.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.microsoft.com/en-us/research/publication/post-quantum-key-exchange-for-the-tls-protocol-from-the-ring-learning-with-errors-problem/",
-            "title": "Post-quantum Key Exchange for the TLS Protocol from the Ring Learning with Errors Problem"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-07",
-          "event": "Google ran the CECPQ1 experiment (NewHope plus X25519) in Chrome with Google servers and measured latency, finding no unexpected impediment to deployment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.imperialviolet.org/2016/11/28/cecpq1.html",
-            "title": "CECPQ1 results"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-04-08",
-          "event": "OpenSSH 9.0 made the hybrid Streamlined NTRU Prime + x25519 key exchange the default in ssh and sshd.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.openssh.org/txt/release-9.0",
-            "title": "OpenSSH 9.0 release notes"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-10",
-          "event": "Hybrid X25519MLKEM768 is on by default in Chrome, Firefox, Go, OpenSSL and Apple OSes, and a majority of human traffic to Cloudflare uses post-quantum key exchange.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.cloudflare.com/pq-2025",
-            "title": "The state of the post-quantum Internet in 2025"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "U.S. National Institute of Standards and Technology will recommend new guidelines in 2021 to help organizations transition to new cryptography standards.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Updating Post-Quantum Cryptography Standards",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-348"
-        },
-        {
-          "year": 2022,
-          "statement": "Quantum computing poses a serious risk to current cryptography standards, as they are able to solve much more complex problems than what classical computers can tackle today.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Updating Post-Quantum Cryptography Standards",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-441"
-        },
-        {
-          "year": 2023,
-          "statement": "Q-day: the day quantum computers break the internet.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-447"
-        },
-        {
-          "year": 2023,
-          "statement": "Postquantum Cryptography: innovation trigger, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-006"
-        },
-        {
-          "year": 2024,
-          "statement": "Experts predict that quantum computers, which could mature within five to 20 years, will have significant implications for cybersecurity because of their ability to break existing encryption methods and digital signatures.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2025-005"
-        },
-        {
-          "year": 2024,
-          "statement": "Deloitte predicts that the number of companies, and the dollars spent, working on implementing post quantum cryptography standards will quadruple in 2025 compared with 2023.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2025-016"
-        },
-        {
-          "year": 2024,
-          "statement": "“Q-Day” refers to the threshold when quantum computers can crack traditional internet-securing encryption protocols.",
-          "verdict": null,
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-485"
-        },
-        {
-          "year": 2025,
-          "statement": "The emergence of quantum computing presents new opportunities.",
-          "verdict": null,
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-137"
-        },
-        {
-          "year": 2025,
-          "statement": "While white hat teams attempt to break encryption, other researchers are working on developing quantum-safe cryptography to replace the widely-used encryption methods that secure much of today’s digital information.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
-        }
-      ]
-    },
-    "tech:post-quantum-cryptography-4392a6e4-3c15-4c2d-8ccf-0ea3e766b86c": {
-      "level": 9,
-      "explainer": "post-quantum-cryptography",
-      "explainer_text": {
-        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
-        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
-      },
-      "description": [
-        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
-        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
-        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1978-04-15",
-          "event": "R. J. McEliece (JPL) described a public-key cryptosystem based on algebraic coding theory, the origin of code-based PQC.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ipnpr.jpl.nasa.gov/progress_report/42-44/44N.html",
-            "title": "A Public-Key Cryptosystem Based On Algebraic Coding Theory (DSN Progress Report 42-44)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2014-08",
-          "event": "Bos, Costello, Naehrig and Stebila built a ring-LWE key exchange into TLS cipher suites in OpenSSL and benchmarked it against ECDH with the Apache web server, as a lattice-based post-quantum handshake.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.microsoft.com/en-us/research/publication/post-quantum-key-exchange-for-the-tls-protocol-from-the-ring-learning-with-errors-problem/",
-            "title": "Post-quantum Key Exchange for the TLS Protocol from the Ring Learning with Errors Problem"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-07",
-          "event": "Google ran the CECPQ1 experiment (NewHope plus X25519) in Chrome with Google servers and measured latency, finding no unexpected impediment to deployment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.imperialviolet.org/2016/11/28/cecpq1.html",
-            "title": "CECPQ1 results"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-04-08",
-          "event": "OpenSSH 9.0 made the hybrid Streamlined NTRU Prime + x25519 key exchange the default in ssh and sshd.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.openssh.org/txt/release-9.0",
-            "title": "OpenSSH 9.0 release notes"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-10",
-          "event": "Hybrid X25519MLKEM768 is on by default in Chrome, Firefox, Go, OpenSSL and Apple OSes, and a majority of human traffic to Cloudflare uses post-quantum key exchange.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.cloudflare.com/pq-2025",
-            "title": "The state of the post-quantum Internet in 2025"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "U.S. National Institute of Standards and Technology will recommend new guidelines in 2021 to help organizations transition to new cryptography standards.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Updating Post-Quantum Cryptography Standards",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-348"
-        },
-        {
-          "year": 2022,
-          "statement": "Quantum computing poses a serious risk to current cryptography standards, as they are able to solve much more complex problems than what classical computers can tackle today.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Updating Post-Quantum Cryptography Standards",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-441"
-        },
-        {
-          "year": 2023,
-          "statement": "Q-day: the day quantum computers break the internet.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-447"
-        },
-        {
-          "year": 2023,
-          "statement": "Postquantum Cryptography: innovation trigger, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-006"
-        },
-        {
-          "year": 2024,
-          "statement": "Experts predict that quantum computers, which could mature within five to 20 years, will have significant implications for cybersecurity because of their ability to break existing encryption methods and digital signatures.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2025-005"
-        },
-        {
-          "year": 2024,
-          "statement": "Deloitte predicts that the number of companies, and the dollars spent, working on implementing post quantum cryptography standards will quadruple in 2025 compared with 2023.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2025-016"
-        },
-        {
-          "year": 2024,
-          "statement": "“Q-Day” refers to the threshold when quantum computers can crack traditional internet-securing encryption protocols.",
-          "verdict": null,
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-485"
-        },
-        {
-          "year": 2025,
-          "statement": "The emergence of quantum computing presents new opportunities.",
-          "verdict": null,
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-137"
-        },
-        {
-          "year": 2025,
-          "statement": "While white hat teams attempt to break encryption, other researchers are working on developing quantum-safe cryptography to replace the widely-used encryption methods that secure much of today’s digital information.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
-        }
-      ]
-    },
-    "tech:post-quantum-cryptography-5303cdca-7bb4-4bb0-b60c-9494fe70e585": {
-      "level": 9,
-      "explainer": "post-quantum-cryptography",
-      "explainer_text": {
-        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
-        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
-      },
-      "description": [
-        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
-        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
-        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1978-04-15",
-          "event": "R. J. McEliece (JPL) described a public-key cryptosystem based on algebraic coding theory, the origin of code-based PQC.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ipnpr.jpl.nasa.gov/progress_report/42-44/44N.html",
-            "title": "A Public-Key Cryptosystem Based On Algebraic Coding Theory (DSN Progress Report 42-44)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2014-08",
-          "event": "Bos, Costello, Naehrig and Stebila built a ring-LWE key exchange into TLS cipher suites in OpenSSL and benchmarked it against ECDH with the Apache web server, as a lattice-based post-quantum handshake.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.microsoft.com/en-us/research/publication/post-quantum-key-exchange-for-the-tls-protocol-from-the-ring-learning-with-errors-problem/",
-            "title": "Post-quantum Key Exchange for the TLS Protocol from the Ring Learning with Errors Problem"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-07",
-          "event": "Google ran the CECPQ1 experiment (NewHope plus X25519) in Chrome with Google servers and measured latency, finding no unexpected impediment to deployment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.imperialviolet.org/2016/11/28/cecpq1.html",
-            "title": "CECPQ1 results"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-04-08",
-          "event": "OpenSSH 9.0 made the hybrid Streamlined NTRU Prime + x25519 key exchange the default in ssh and sshd.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.openssh.org/txt/release-9.0",
-            "title": "OpenSSH 9.0 release notes"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-10",
-          "event": "Hybrid X25519MLKEM768 is on by default in Chrome, Firefox, Go, OpenSSL and Apple OSes, and a majority of human traffic to Cloudflare uses post-quantum key exchange.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.cloudflare.com/pq-2025",
-            "title": "The state of the post-quantum Internet in 2025"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "U.S. National Institute of Standards and Technology will recommend new guidelines in 2021 to help organizations transition to new cryptography standards.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Updating Post-Quantum Cryptography Standards",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-348"
-        },
-        {
-          "year": 2022,
-          "statement": "Quantum computing poses a serious risk to current cryptography standards, as they are able to solve much more complex problems than what classical computers can tackle today.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Updating Post-Quantum Cryptography Standards",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-441"
-        },
-        {
-          "year": 2023,
-          "statement": "Q-day: the day quantum computers break the internet.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-447"
-        },
-        {
-          "year": 2023,
-          "statement": "Postquantum Cryptography: innovation trigger, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-006"
-        },
-        {
-          "year": 2024,
-          "statement": "Experts predict that quantum computers, which could mature within five to 20 years, will have significant implications for cybersecurity because of their ability to break existing encryption methods and digital signatures.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2025-005"
-        },
-        {
-          "year": 2024,
-          "statement": "Deloitte predicts that the number of companies, and the dollars spent, working on implementing post quantum cryptography standards will quadruple in 2025 compared with 2023.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2025-016"
-        },
-        {
-          "year": 2024,
-          "statement": "“Q-Day” refers to the threshold when quantum computers can crack traditional internet-securing encryption protocols.",
-          "verdict": null,
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-485"
-        },
-        {
-          "year": 2025,
-          "statement": "The emergence of quantum computing presents new opportunities.",
-          "verdict": null,
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-137"
-        },
-        {
-          "year": 2025,
-          "statement": "While white hat teams attempt to break encryption, other researchers are working on developing quantum-safe cryptography to replace the widely-used encryption methods that secure much of today’s digital information.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
-        }
-      ]
-    },
-    "tech:green-ammonia-export-infrastructure-121c9fa3-0b9b-4b31-91ad-7ab017b288b8": {
-      "level": 8,
-      "explainer": "green-ammonia-export-infrastructure",
-      "explainer_text": {
-        "headline": "Gulf states turn green hydrogen into ammonia, so clean energy can be exported by ship.",
-        "caption": "Ammonia can use existing shipping infrastructure, but production and dedicated export facilities still have to scale."
-      },
-      "description": [
-        "Green ammonia is being positioned by Gulf states as a key vector for clean energy exports, leveraging their established petrochemical expertise, port infrastructure, and global energy trade relationships. This strategy aims to maintain their position as major energy suppliers in a decarbonizing world.",
-        "As of August 2026, Saudi Arabia is actively developing green ammonia production and export facilities. The NEOM green hydrogen project, a significant undertaking, is in its commissioning phase with commercial operations anticipated in 2027. This project, alongside initiatives like the Saudi-German Hydrogen Bridge agreement and Oman's Hydrom projects, demonstrates a concrete shift towards building the necessary infrastructure for large-scale green ammonia export.",
-        "While ammonia can utilize existing shipping infrastructure, the development of dedicated export facilities and the scaling of green ammonia production are critical. Challenges remain in optimizing supply chains and addressing potential market failures that could inhibit the full development of this export industry, as highlighted by recent research."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2020-07-07",
-          "event": "Air Products, ACWA Power and NEOM signed an agreement for a USD 5 billion renewable-powered plant at NEOM to make 1.2 million t/yr of green ammonia for export; Air Products to transport it worldwide and crack it back to hydrogen.",
-          "confidence": "high",
-          "source": {
-            "url": "https://acwapower.com/en/media-center/latest-news/air-products-acwa-power-and-neom-sign-agreement-for-5-billion-production-facility-in-neom-powered-by-renewable-energy-for-production-and-export-of-green-hydrogen-to-global-markets/",
-            "title": "Air Products, ACWA Power and NEOM sign agreement for $5 billion production facility in NEOM powered by renewable energy for production and export of green hydrogen to global markets"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-05-22",
-          "event": "NEOM Green Hydrogen Company reached financial close (USD 8.4 billion) and secured an exclusive 30-year offtake agreement with Air Products for all green ammonia from the NEOM plant, for export.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://acwapower.com/en/media-center/latest-news/neom-green-hydrogen-company-completes-financial-close-at-a-total-investment-value-of-usd-84-billion-in-the-world-s-largest-carbon-free-green-hydrogen-plant/",
-            "title": "NEOM Green Hydrogen Company completes financial close at a total investment value of USD 8.4 billion"
-          }
-        }
-      ]
-    },
-    "tech:logistics-control-tower-platforms-5a0df4b0-2e6f-4d1f-a5b0-5c3037af1b2d": {
-      "level": 7,
-      "explainer": "logistics-control-tower-platforms",
-      "explainer_text": {
-        "headline": "A control tower merges siloed logistics data and flags potential disruptions before teams have to react.",
-        "caption": "Teams can focus on the critical exceptions, which speeds up resolution and reduces costly delays."
-      },
-      "description": [
-        "Logistics control tower platforms act as central command centers for global supply chains, integrating data from various sources like TMS, ERP, WMS, and IoT sensors. This aggregation provides a unified, real-time view of operations across different carriers, modes, and regions, moving beyond siloed traditional systems.",
-        "The core value lies in shifting from reactive to proactive management. By analyzing historical data and external factors, these platforms offer predictive ETAs and automatically flag potential disruptions. This exception-based approach allows teams to focus on critical issues, accelerating problem resolution and reducing costly delays. Enhanced visibility and responsiveness are crucial for industries with just-in-time or perishable goods, leading to lower inventory costs and improved customer satisfaction.",
-        "Major logistics providers and enterprise shippers widely adopt these platforms for managing complex, global networks. They have proven essential during supply chain volatility, enabling rapid rerouting and inventory reallocation. Future developments include carbon tracking, autonomous decision-making for routine exceptions, and blockchain integration, positioning control towers as intelligent orchestration layers for more resilient and responsive supply chains."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "2003",
-          "event": "Exel puts its Logistic Control Tower (LCT) into operation on the Parcelhouse/IBM Control Tower Solution. The LCT lets Exel manage multiple providers from one hub with real-time red-flagging of deviations. Implementation began in 2003, and Alfa Laval was the first Exel customer served by it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.logisticsmanager.com/348-ground-control/",
-            "title": "Ground control"
-          }
-        }
-      ]
-    },
-    "tech:industrial-carbon-capture-and-utilization-ccus-fde952b4-8bab-4b7b-9749-040853d2b762": {
-      "level": 7,
-      "explainer": "carbon-capture-utilisation-and-storage",
-      "explainer_text": {
-        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
-        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
-      },
-      "description": [
-        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
-        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
-        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1977-03",
-          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
-            "title": "1977: Cesare Marchetti coins term geoengineering"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2007",
-          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
-          "confidence": "low",
-          "source": {
-            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
-            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009",
-          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
-            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
-          }
-        }
-      ]
-    },
     "tech:green-hydrogen-production-51d9de49-6fd7-45a8-ade6-230f8277a5c1": {
       "level": 7,
       "explainer": "green-hydrogen-production",
@@ -8724,36 +8427,302 @@
         }
       ]
     },
-    "tech:green-ammonia-for-export-and-shipping-fuel-5f0f5092-ab9f-4604-af18-41094a0a9ddc": {
-      "level": 6,
-      "explainer": "green-ammonia-for-export-and-shipping-fuel",
+    "tech:hyperautomated-warehousing-753e6b58-1079-4e56-aec6-42deec241ac2": {
+      "level": 7,
+      "explainer": "hyperautomated-warehousing",
       "explainer_text": {
-        "headline": "Green ammonia is being developed to give ammonia two new jobs: carrying hydrogen exports and fuelling ships.",
-        "caption": "Existing ammonia transport gives it a base, but Australian efforts are still early and global rules for net-zero shipping fuels keep being deferred."
+        "headline": "In a dark warehouse, stored goods travel to a robot arm, so no one has to walk the aisles.",
+        "caption": "Software coordinates storage, transport and picking around the clock, though current sites often keep a small crew for exceptions and maintenance."
       },
       "description": [
-        "Green ammonia is being developed for dual purposes: as a carrier for hydrogen exports and as a fuel for maritime shipping. The existing global infrastructure for ammonia transport provides a foundation for its use in these applications. As of late 2026, several Australian initiatives are focused on producing green ammonia for export markets, particularly to Japan and Korea, supported by Australia's Guarantee of Origin scheme.",
-        "Despite these developments, the technology's adoption remains in the project stage. For instance, a significant project anticipated final investment decisions in 2027, with construction planned for 2028. A key impediment to broader deployment is the slow pace of international regulatory alignment. Decisions on frameworks for net-zero shipping fuels have been repeatedly deferred by the International Maritime Organization (IMO), with discussions set to continue into 2027, highlighting the challenges in establishing a clear regulatory path for green ammonia as a shipping fuel."
+        "Hyperautomated warehousing addresses escalating labor costs, space constraints, and demand for faster fulfillment through facilities where autonomous mobile robots (AMRs), automated storage and retrieval systems (AS/RS), and AI orchestration software operate without human intervention. These \"dark warehouses\" leverage sensors and spatial mapping for navigation, integrating robotic arms for picking, AMRs for transport, and AS/RS for dense storage. Machine learning algorithms continuously optimize operations based on real-time data.",
+        "The business case includes 24/7 operations, improved space utilization (potentially 40-50% reduction in footprint), higher order accuracy, and increased throughput. Enhanced visibility into inventory and operations enables predictive maintenance and dynamic workflow adjustments. Early adopters in e-commerce, grocery delivery, and 3PL are deploying these facilities, particularly for high-volume products.",
+        "While upfront capital remains substantial, declining automation costs and AI advances are broadening economic viability. Current deployments often retain small human crews for exception handling and maintenance, indicating a hybrid model may persist. The trajectory points toward systems capable of handling greater product variety and integrating with autonomous delivery, forming a foundation for autonomous supply chains."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1976-04",
-          "event": "An APL-linked report described ocean thermal plant-ships making ammonia at sea from renewable power for delivery to the US.",
-          "confidence": "high",
+          "level": 1,
+          "reached_on": "1956-11",
+          "event": "A New Departure ad in Scientific American described a 'magic warehouse' in which electronic control received, checked, assembled, packed and shipped orders untouched by human hands. This is an early statement of the fully automated warehouse idea, with no application worked out.",
+          "confidence": "low",
           "source": {
-            "url": "https://www.osti.gov/biblio/7294627",
-            "title": "Maritime and construction aspects of ocean thermal energy conversion (OTEC) plant ships: detailed report"
+            "url": "https://gizmodo.com/the-futuristic-automated-warehouse-of-1956-was-all-smil-1070624879",
+            "title": "The Futuristic Automated Warehouse of 1956 Was All Smiles"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2002",
+          "event": "Kiva's robotic warehouse technology began as diagrams and queuing-theory equations, with no physical test yet.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
+            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2008-07",
+          "event": "Kiva (then Distrobot) built its first robot models, metal boxes on wheels that moved between points, before navigation and collision detection existed.",
+          "confidence": "low",
+          "source": {
+            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
+            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
           }
         },
         {
           "level": 6,
-          "reached_on": "2013",
-          "event": "The University of Minnesota's West Central Research and Outreach Center brought online a wind-powered ammonia pilot plant using electrolytic hydrogen (built for fertiliser).",
+          "reached_on": "2012-12",
+          "event": "Symbotic (formerly CasePick Systems) autonomous rovers converted C&S Wholesale Grocers' Newburgh, N.Y. warehouse to full automation of case storage and retrieval, with no human touch after receiving. This was the first full system working in a real warehouse.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mmh.com/article/automated_warehouse_requires_no_human_touch_after_receiving",
+            "title": "Automated warehouse requires no human touch after receiving"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-09",
+          "event": "JD.com announces completion of its Shanghai 'Asia No 1' warehouse with receiving, storage, packaging and sorting fully automatic, using about 1,000 robots.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://subsites.chinadaily.com.cn/jiading/2017-10/16/c_709096.htm",
+            "title": "JD.com completes first unmanned warehouse in Shanghai"
+          }
+        }
+      ]
+    },
+    "tech:digital-freight-marketplaces-and-dynamic-pricing-6c4c9df4-21c8-4cfb-abe8-765c99360023": {
+      "level": 9,
+      "explainer": "digital-freight-marketplaces-and-dynamic-pricing",
+      "explainer_text": {
+        "headline": "An algorithm matches shippers with carriers and prices each load as the market moves.",
+        "caption": "Shippers get instant quotes, and smart contracts automate booking, payment and documents."
+      },
+      "description": [
+        "Digital freight marketplaces are online platforms that directly connect shippers with carriers, replacing traditional brokerage models with algorithmic matching and dynamic pricing. These systems aggregate freight demand and supply, using algorithms to optimize pairings based on factors like route, timing, and cargo specifics. Dynamic pricing adjusts rates in real-time according to market conditions, while smart contracts automate booking, payment, and documentation processes.",
+        "These platforms address long-standing inefficiencies in the freight industry, such as information asymmetry and market fragmentation. By providing price transparency and instant quoting, they enable shippers to find better rates and capacity more quickly. For carriers, especially smaller ones, marketplaces offer access to a wider customer base and reduce administrative burdens. The automation of transactions minimizes errors and speeds up settlements, while the data generated aids in network-wide optimization and asset utilization.",
+        "The technology has seen significant adoption, particularly in full-truckload shipping, with several platforms handling substantial transaction volumes. While traditional brokerage still dominates for complex shipments, digital marketplaces are increasingly integrated with other supply chain systems and exploring advanced features like predictive analytics. Their role as essential logistics infrastructure is solidifying, driving efficiency and better asset utilization across global supply chains."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1998-07-14",
+          "event": "IBM filed a patent for an electronic exchange where carriers post asks (capacity, minimum price) and shippers post bids (load, price), and a clearinghouse matches them by double auction.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6035289",
+            "title": "US6035289A - Method and apparatus for electronic trading of carrier cargo capacity"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2000-10",
+          "event": "FreightWise began a controlled launch of an internet truckload exchange: shippers bid on carrier-posted capacity, with online settlement and payment guarantee.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.truckinginfo.com/news/freightwise-exchange-debuts-on-web",
+            "title": "FreightWise exchange debuts on web"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2004-02",
+          "event": "uShip launched an online freight marketplace where shippers post loads, carriers place competing bids, and the deal and payment are completed online.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ttnews.com/articles/itech-striking-freight-deals-online",
+            "title": "iTECH: Striking Freight Deals Online"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024-11",
+          "event": "Several suppliers offer automated matching, instant booking and automated tendering and acceptance (Uber Freight, C.H. Robinson, RXO, Parade, Flexport/Convoy, Transfix); Uber Freight reported about $1.27B freight gross bookings in Q4 2024.",
           "confidence": "low",
           "source": {
-            "url": "https://issues.org/wind-ammonia-minnesota-kagan-reese/",
-            "title": "Harvesting Minnesota's Wind Twice"
+            "url": "https://www.logisticsmgmt.com/article/2024_digital_freight_matching_roundtable_evolving_for_a_digitized_future/technology",
+            "title": "2024 Digital Freight Matching Roundtable: Evolving for a digitized future"
+          }
+        }
+      ]
+    },
+    "tech:green-ammonia-export-infrastructure-121c9fa3-0b9b-4b31-91ad-7ab017b288b8": {
+      "level": 8,
+      "explainer": "green-ammonia-export-infrastructure",
+      "explainer_text": {
+        "headline": "Gulf states turn green hydrogen into ammonia, so clean energy can be exported by ship.",
+        "caption": "Ammonia can use existing shipping infrastructure, but production and dedicated export facilities still have to scale."
+      },
+      "description": [
+        "Green ammonia is being positioned by Gulf states as a key vector for clean energy exports, leveraging their established petrochemical expertise, port infrastructure, and global energy trade relationships. This strategy aims to maintain their position as major energy suppliers in a decarbonizing world.",
+        "As of August 2026, Saudi Arabia is actively developing green ammonia production and export facilities. The NEOM green hydrogen project, a significant undertaking, is in its commissioning phase with commercial operations anticipated in 2027. This project, alongside initiatives like the Saudi-German Hydrogen Bridge agreement and Oman's Hydrom projects, demonstrates a concrete shift towards building the necessary infrastructure for large-scale green ammonia export.",
+        "While ammonia can utilize existing shipping infrastructure, the development of dedicated export facilities and the scaling of green ammonia production are critical. Challenges remain in optimizing supply chains and addressing potential market failures that could inhibit the full development of this export industry, as highlighted by recent research."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2020-07-07",
+          "event": "Air Products, ACWA Power and NEOM signed an agreement for a USD 5 billion renewable-powered plant at NEOM to make 1.2 million t/yr of green ammonia for export; Air Products to transport it worldwide and crack it back to hydrogen.",
+          "confidence": "high",
+          "source": {
+            "url": "https://acwapower.com/en/media-center/latest-news/air-products-acwa-power-and-neom-sign-agreement-for-5-billion-production-facility-in-neom-powered-by-renewable-energy-for-production-and-export-of-green-hydrogen-to-global-markets/",
+            "title": "Air Products, ACWA Power and NEOM sign agreement for $5 billion production facility in NEOM powered by renewable energy for production and export of green hydrogen to global markets"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-05-22",
+          "event": "NEOM Green Hydrogen Company reached financial close (USD 8.4 billion) and secured an exclusive 30-year offtake agreement with Air Products for all green ammonia from the NEOM plant, for export.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://acwapower.com/en/media-center/latest-news/neom-green-hydrogen-company-completes-financial-close-at-a-total-investment-value-of-usd-84-billion-in-the-world-s-largest-carbon-free-green-hydrogen-plant/",
+            "title": "NEOM Green Hydrogen Company completes financial close at a total investment value of USD 8.4 billion"
+          }
+        }
+      ]
+    },
+    "tech:smart-ports-and-automated-terminals-4487a75d-e563-45e2-a613-8d7265f22049": {
+      "level": 9,
+      "explainer": "smart-ports-and-automated-terminals",
+      "explainer_text": {
+        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
+        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
+      },
+      "description": [
+        "As of November 2026, Singapore's Tuas Mega Port is consolidating its container operations into a single terminal, with a planned capacity of 65 million TEU. The terminal utilizes automated yard cranes and autonomous, AI-enabled guided vehicles (AGVs) for container movement, as reported by SAFETY4SEA and MPA. This consolidation aims to streamline operations for Singapore, the world's busiest transshipment hub, which handled 44.66 million TEU in 2025.",
+        "The port's development is structured in four phases, with full completion anticipated in the 2040s. Phase Two commenced construction on November 20, 2026, and is scheduled to begin operations in 2028. The 65 million TEU capacity remains a projected figure until the later phases are finalized, and the terminal described in November 2026 is still in its construction stages.",
+        "The implementation of autonomous systems in mega-ports is a growing trend, though challenges remain in scaling and integration. Research into readiness indices for such operations, like the one proposed for Southeast Asia, highlights the ongoing efforts to support advanced port technologies. The development at Tuas Port exemplifies a significant step towards highly automated port logistics."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1993",
+          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993",
+          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01-08",
+          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
+            "title": "China ranks first globally in number of intelligent ports"
+          }
+        }
+      ]
+    },
+    "tech:undersea-sensor-grids-seabed-infrastructure-5f8a764f-e91e-4f07-859c-54bbd6885363": {
+      "level": 7,
+      "explainer": "undersea-sensor-grids-seabed-infrastructure",
+      "explainer_text": {
+        "headline": "Networked seabed sensors turn separate detections into one submarine track.",
+        "caption": "The grid can keep watch over cable routes and chokepoints, but reliability and upkeep in harsh seas remain hard."
+      },
+      "description": [
+        "Undersea sensor grids and seabed infrastructure are distributed networks of acoustic, magnetic, and pressure sensors deployed on the seabed and critical undersea routes. These are networked via fiber, optical, or acoustic links to create comprehensive underwater surveillance systems. The grids provide persistent maritime domain awareness, enabling submarine tracking, undersea cable protection, and monitoring of strategic chokepoints.",
+        "This technology addresses the challenge of underwater surveillance by creating transparent ocean environments. Defense contractors and ocean technology companies are actively developing these systems, driven by growing underwater threats and the need for enhanced maritime defense. The ability to detect and track underwater threats is crucial for national security.",
+        "While significant progress has been made, ensuring network reliability, managing complex deployment logistics, and maintaining these systems in harsh marine environments remain key challenges. The technology represents an important evolution in maritime surveillance, but requires continued development to achieve the coverage and reliability needed for comprehensive monitoring. Success hinges on proving effectiveness and managing deployment costs."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1915-08-01",
+          "event": "Mitchell tests a wire loop at the end of Leith Pier. The loop detects a passing trawler through the induced current.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Alexander_Crichton_Mitchell",
+            "title": "Alexander Crichton Mitchell"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1915-08",
+          "event": "A submerged detection cable is laid on the seabed of the Firth of Forth to detect passing submarines by induced voltage (Mitchell's indicator loop).",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
+            "title": "Anti-submarine indicator loop"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1918-04-27",
+          "event": "Indicator loops at Dumpton Gap, Broadstairs, near Margate, start operating: first recorded use of the loops, before the Scapa Flow loop minefields.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://indicatorloops.com/loopworks.htm",
+            "title": "Indicator Loops"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1918-10-28",
+          "event": "Royal Navy indicator loop and hydrophones at Scapa Flow detect the German submarine UB-116; a controlled minefield sinks it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
+            "title": "Anti-submarine indicator loop"
+          }
+        }
+      ]
+    },
+    "tech:industrial-carbon-capture-utilization-and-storage-ccus-b4571c02-3eae-4a98-8ee6-6692dc7395e1": {
+      "level": 7,
+      "explainer": "carbon-capture-utilisation-and-storage",
+      "explainer_text": {
+        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
+        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
+      },
+      "description": [
+        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
+        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
+        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1977-03",
+          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
+            "title": "1977: Cesare Marchetti coins term geoengineering"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2007",
+          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
+          "confidence": "low",
+          "source": {
+            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
+            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009",
+          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
+            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
           }
         }
       ]
@@ -8898,220 +8867,200 @@
         }
       ]
     },
-    "tech:undersea-sensor-grids-seabed-infrastructure-5f8a764f-e91e-4f07-859c-54bbd6885363": {
-      "level": 7,
-      "explainer": "undersea-sensor-grids-seabed-infrastructure",
-      "explainer_text": {
-        "headline": "Networked seabed sensors turn separate detections into one submarine track.",
-        "caption": "The grid can keep watch over cable routes and chokepoints, but reliability and upkeep in harsh seas remain hard."
-      },
-      "description": [
-        "Undersea sensor grids and seabed infrastructure are distributed networks of acoustic, magnetic, and pressure sensors deployed on the seabed and critical undersea routes. These are networked via fiber, optical, or acoustic links to create comprehensive underwater surveillance systems. The grids provide persistent maritime domain awareness, enabling submarine tracking, undersea cable protection, and monitoring of strategic chokepoints.",
-        "This technology addresses the challenge of underwater surveillance by creating transparent ocean environments. Defense contractors and ocean technology companies are actively developing these systems, driven by growing underwater threats and the need for enhanced maritime defense. The ability to detect and track underwater threats is crucial for national security.",
-        "While significant progress has been made, ensuring network reliability, managing complex deployment logistics, and maintaining these systems in harsh marine environments remain key challenges. The technology represents an important evolution in maritime surveillance, but requires continued development to achieve the coverage and reliability needed for comprehensive monitoring. Success hinges on proving effectiveness and managing deployment costs."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1915-08-01",
-          "event": "Mitchell tests a wire loop at the end of Leith Pier. The loop detects a passing trawler through the induced current.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Alexander_Crichton_Mitchell",
-            "title": "Alexander Crichton Mitchell"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1915-08",
-          "event": "A submerged detection cable is laid on the seabed of the Firth of Forth to detect passing submarines by induced voltage (Mitchell's indicator loop).",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
-            "title": "Anti-submarine indicator loop"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1918-04-27",
-          "event": "Indicator loops at Dumpton Gap, Broadstairs, near Margate, start operating: first recorded use of the loops, before the Scapa Flow loop minefields.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://indicatorloops.com/loopworks.htm",
-            "title": "Indicator Loops"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1918-10-28",
-          "event": "Royal Navy indicator loop and hydrophones at Scapa Flow detect the German submarine UB-116; a controlled minefield sinks it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
-            "title": "Anti-submarine indicator loop"
-          }
-        }
-      ]
-    },
-    "tech:smart-ports-and-automated-terminals-4487a75d-e563-45e2-a613-8d7265f22049": {
-      "level": 9,
-      "explainer": "smart-ports-and-automated-terminals",
-      "explainer_text": {
-        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
-        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
-      },
-      "description": [
-        "As of November 2026, Singapore's Tuas Mega Port is consolidating its container operations into a single terminal, with a planned capacity of 65 million TEU. The terminal utilizes automated yard cranes and autonomous, AI-enabled guided vehicles (AGVs) for container movement, as reported by SAFETY4SEA and MPA. This consolidation aims to streamline operations for Singapore, the world's busiest transshipment hub, which handled 44.66 million TEU in 2025.",
-        "The port's development is structured in four phases, with full completion anticipated in the 2040s. Phase Two commenced construction on November 20, 2026, and is scheduled to begin operations in 2028. The 65 million TEU capacity remains a projected figure until the later phases are finalized, and the terminal described in November 2026 is still in its construction stages.",
-        "The implementation of autonomous systems in mega-ports is a growing trend, though challenges remain in scaling and integration. Research into readiness indices for such operations, like the one proposed for Southeast Asia, highlights the ongoing efforts to support advanced port technologies. The development at Tuas Port exemplifies a significant step towards highly automated port logistics."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "1993",
-          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993",
-          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-01-08",
-          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
-            "title": "China ranks first globally in number of intelligent ports"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-marine-vessels-c3aeecec-6bcf-471f-99d2-591450771034": {
+    "tech:floating-offshore-wind-b2ff761b-7add-4ccd-8387-aa02bfd7a615": {
       "level": 8,
-      "explainer": "autonomous-cargo-vessels",
+      "explainer": "floating-offshore-wind",
       "explainer_text": {
-        "headline": "On an unmanned cargo ship, software spots a collision risk and changes course.",
-        "caption": "Singapore is testing autonomous and remotely operated vessels in its strait, a route used by over 1,000 vessels daily."
+        "headline": "A floating foundation moored to the seabed puts turbines in water too deep for fixed towers.",
+        "caption": "Semi-submersible and spar hulls built in shipyards open deep-water sites where fixed-bottom structures cannot reach."
       },
       "description": [
-        "AI navigation on an autonomous cargo vessel processes sensor data in real time for route optimization, collision avoidance and weather routing. Current implementations are hybrid, with remote human oversight from shore control centers that are able to intervene when the onboard systems need help.",
-        "Early deployments are phased, starting on short coastal routes and enclosed waterways before any move to transoceanic voyages. Several maritime nations have regulatory frameworks and testing zones for autonomous ship trials, and industry builds the standards that these trials rely on. As of June 2026, ABS and its partners study only a conditional unmanned bridge for open-ocean passage, and the IMO MASS Code, adopted in May 2026, is non-mandatory.",
-        "The Yara Birkeland, christened on 29 April 2022, sails with an onboard crew and remains in testing toward autonomous operation, according to Kongsberg in 2024. Clippership is building a 24-metre wind-powered autonomous cargo vessel, with a launch planned for late 2026."
+        "South Korea is targeting 14.3 GW of offshore wind by 2030, with a significant portion planned for floating wind installations in deep waters. Major shipbuilders like HD Hyundai Heavy Industries and Samsung Heavy Industries are leveraging their extensive experience in constructing deepwater vessels and offshore platforms to develop and manufacture floating wind turbine foundations. These foundations, primarily semi-submersible and spar-type designs, are crucial for enabling wind energy generation in locations where fixed-bottom structures are not feasible due to water depth.",
+        "The manufacturing capabilities of Korean shipyards align closely with the requirements for floating wind foundations. Skills in welding large steel structures, managing complex offshore logistics, and operating heavy-lift equipment, honed over decades of shipbuilding, are directly transferable. This positions companies like HD Hyundai, with its Ulsan shipyard, to produce these foundations at a scale and potentially cost that offers a competitive advantage.",
+        "The Ulsan Floating Offshore Wind Project, a 1.5 GW development, serves as a key initiative, attracting participation from major Korean conglomerates such as SK, Hanwha, and HD Hyundai. The successful transition of these shipyards into floating wind foundation manufacturing represents a strategic diversification, providing a new revenue stream to mitigate the cyclical nature of the commercial shipbuilding industry while utilizing existing infrastructure and skilled labor."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "2012-09",
-          "event": "The EU-funded MUNIN project began on 2012-09-01 under Fraunhofer CML. It formulated a concept for an unmanned merchant ship with onboard autonomous operation and a shore control centre.",
+          "reached_on": "1972",
+          "event": "William Heronemus (UMass Amherst) introduced the concept of large-scale offshore floating wind turbines.",
           "confidence": "medium",
           "source": {
-            "url": "https://cordis.europa.eu/project/id/314286/reporting",
-            "title": "Final Report Summary - MUNIN (Maritime Unmanned Navigation through Intelligence in Networks)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014-09",
-          "event": "MUNIN partners from four countries ran the first simulator trials of the unmanned-ship control concepts at the Maritime Simulation Centre Warnemünde. Scenarios covered machinery fault handling and collision detection and avoidance from a shore control centre.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://idw-online.de/en/news604421",
-            "title": "Internationale Forschung in Warnemünde zur Steuerung unbemannter Schiffe"
+            "url": "https://en.wikipedia.org/wiki/Floating_wind_turbine",
+            "title": "Floating wind turbine"
           }
         },
         {
           "level": 4,
-          "reached_on": "2015-08",
-          "event": "MUNIN finished prototypes of an advanced sensor module, an autonomous navigation system, an autonomous engine control system and a shore control centre, and validated them together mainly in simulators.",
-          "confidence": "medium",
+          "reached_on": "2005",
+          "event": "Statoil/Norsk Hydro tested a 1:47 scale Hywind model in the MARINTEK ocean basin, the first tests of the offshore floating turbine design.",
+          "confidence": "low",
           "source": {
-            "url": "https://cordis.europa.eu/project/id/314286/reporting",
-            "title": "Final Report Summary - MUNIN (Maritime Unmanned Navigation through Intelligence in Networks)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-11-28",
-          "event": "Wärtsilä ran a full automated dock-to-dock trial on the Norled ferry Folgefonn, in front of the Norwegian Maritime Authority, with the ferry sailing between three ports without human intervention.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.wartsila.com/media/news/28-11-2018-wartsila-achieves-notable-advances-in-automated-shipping-with-latest-successful-tests-2332144",
-            "title": "Wärtsilä achieves notable advances in automated shipping with latest successful tests"
+            "url": "https://www.sintef.no/en/sintef-group/timeline/green-world-premiere/",
+            "title": "2005: Green world premiere"
           }
         },
         {
           "level": 6,
-          "reached_on": "2019-09",
-          "event": "NYK ran its Sherpa System for Real ship on the car carrier Iris Leader (China to Japan, 2019-09-14 to 20). The system detected another vessel, avoided it and returned to route, with crew aboard.",
+          "reached_on": "2007-12",
+          "event": "Blue H Technologies deployed an 80 kW floating wind turbine prototype off Apulia, Italy, in deep water.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.freightwaves.com/news/nyk-successfully-trials-wholly-autonomous-ocean-going-car-carrier",
-            "title": "NYK successfully trials wholly autonomous ocean-going car carrier"
+            "url": "https://en.wikipedia.org/wiki/Floating_wind_turbine",
+            "title": "Floating wind turbine"
           }
         },
         {
           "level": 7,
-          "reached_on": "2021-05",
-          "event": "Pola Rise specialists ran the general cargo ship Pola Anfisa in remote-control and autonomous modes for about an hour in the Sea of Azov, then returned control to the ship. It was part of the MARINET a-Navigation trial on commercial vessels.",
-          "confidence": "medium",
+          "reached_on": "2009-09-08",
+          "event": "Statoil's 2.3 MW Hywind Demo, grid-connected in August 2009, officially opened off Karmøy as a pilot test deployment.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.comnews.ru/digital-economy/content/214431/2021-05-11/2021-w19/sitronics-kt-prodemonstrirovala-avtonomnoe-sudovozhdenie-realnykh-usloviyakh",
-            "title": "Sitronics KT продемонстрировала автономное судовождение в реальных условиях"
+            "url": "https://en.wikipedia.org/wiki/Hywind",
+            "title": "Hywind"
           }
         },
         {
           "level": 8,
-          "reached_on": "2026-01-26",
-          "event": "The containership Genbu received ClassNK certification for autonomous operation (2026-01-26) and MLIT certification of its crewless navigation system (2026-01-28). It began regular Kobe–Yokohama–Tokyo service on 2026-01-30 with Level 4-equivalent autonomous navigation.",
-          "confidence": "medium",
+          "reached_on": "2017-10",
+          "event": "Hywind Scotland, a 30 MW floating wind farm of five 6 MW turbines, was commissioned off Peterhead by Equinor and Masdar.",
+          "confidence": "high",
           "source": {
-            "url": "https://tnfsa.nippon-foundation.or.jp/news/13268558",
-            "title": "Genbu begins regular service with Level 4-equivalent autonomous navigation"
+            "url": "https://en.wikipedia.org/wiki/Hywind_Scotland",
+            "title": "Hywind Scotland"
           }
         }
       ],
       "forecasts": [
         {
           "year": 2023,
-          "statement": "Uncrewed, or AI-driven, shipments are emerging as a viable option to move goods and people on the water.",
+          "statement": "The development of floating offshore wind farms continue to accelerate.",
           "verdict": "persisted",
           "about": {
-            "title": "Ocean-Faring Drones",
-            "relation": "same"
+            "title": "Offshore Floating Wind Turbines",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-411"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-078"
         },
         {
           "year": 2024,
-          "statement": "Ocean-faring drones, comprised of both unmanned surface vessels (USVs) or autonomous underwater vehicles (AUVs) are changing the nature of exploits across the seas.",
+          "statement": "Offshore floating wind technology is growing with changes in base designs, innovative turbine configurations, and strengthened regulatory backing in the US and Europe.",
           "verdict": null,
           "about": {
-            "title": "Ocean-Faring Drones",
-            "relation": "same"
+            "title": "Offshore Floating Wind Turbines",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-426"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-267"
+        }
+      ]
+    },
+    "tech:offshore-wind-energy-development-fd3d86bb-1aa2-4d30-b739-44daec9c3d1a": {
+      "level": 9,
+      "explainer": "offshore-wind-energy",
+      "explainer_text": {
+        "headline": "A floating base lets a wind turbine work in deeper water.",
+        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
+      },
+      "description": [
+        "Offshore wind energy generates electricity from turbines installed at sea, and floating wind technology is still nascent globally as of 2026. The Goto floating wind farm off Nagasaki is one of the world's first commercial-scale floating wind projects.",
+        "The resource is large: the Philippines has assessed offshore wind potential of 178 GW as of 2026, and Japan targets 30-45 GW of offshore wind by 2040. Japan's offshore wind deployment still lags far behind the UK, China and Northern Europe.",
+        "By mid-2026 the Philippine DOE had awarded 92 to 95 offshore wind service contracts, over 68 GW, all still in development. First commercial operations in the Philippines are targeted for 2028-2030, and major players include Copenhagen Infrastructure Partners and ACEN. The country lacks port facilities for offshore wind at scale. In Japan, areas were designated as promotion zones under the 2019 Renewable Energy Sea Area Use Act. On 27 August 2025 Mitsubishi withdrew from 1.76 GW of Round 1 projects in Akita and Chiba, and the government plans to re-auction them."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1972",
+          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6046094",
+            "title": "Power from the ocean winds"
+          }
         },
         {
-          "year": 2025,
-          "statement": "Ocean-faring drones, including unmanned surface vessels (USVs) and autonomous underwater vehicles (AUVs), are transforming maritime industries.",
-          "verdict": null,
-          "about": {
-            "title": "Ocean-Faring Drones",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-416"
+          "level": 6,
+          "reached_on": "1990",
+          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
+            "title": "List of offshore wind farms in Sweden"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1991",
+          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
+          "confidence": "high",
+          "source": {
+            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
+            "title": "The world's first offshore wind farm is retiring"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002-12-11",
+          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
+            "title": "Horns Rev Offshore Wind Farm"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2010-12",
+          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
+          "confidence": "high",
+          "source": {
+            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
+            "title": "European Offshore Wind Power Market Increases by 51%"
+          }
+        }
+      ]
+    },
+    "tech:industrial-carbon-capture-and-utilization-ccus-fde952b4-8bab-4b7b-9749-040853d2b762": {
+      "level": 7,
+      "explainer": "carbon-capture-utilisation-and-storage",
+      "explainer_text": {
+        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
+        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
+      },
+      "description": [
+        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
+        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
+        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1977-03",
+          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
+            "title": "1977: Cesare Marchetti coins term geoengineering"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2007",
+          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
+          "confidence": "low",
+          "source": {
+            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
+            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009",
+          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
+            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
+          }
         }
       ]
     },
@@ -9232,116 +9181,6 @@
         }
       ]
     },
-    "tech:industrial-carbon-capture-utilization-and-storage-ccus-b4571c02-3eae-4a98-8ee6-6692dc7395e1": {
-      "level": 7,
-      "explainer": "carbon-capture-utilisation-and-storage",
-      "explainer_text": {
-        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
-        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
-      },
-      "description": [
-        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
-        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
-        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1977-03",
-          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
-            "title": "1977: Cesare Marchetti coins term geoengineering"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2007",
-          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
-          "confidence": "low",
-          "source": {
-            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
-            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009",
-          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
-            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
-          }
-        }
-      ]
-    },
-    "tech:offshore-wind-energy-development-fd3d86bb-1aa2-4d30-b739-44daec9c3d1a": {
-      "level": 9,
-      "explainer": "offshore-wind-energy",
-      "explainer_text": {
-        "headline": "A floating base lets a wind turbine work in deeper water.",
-        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
-      },
-      "description": [
-        "Offshore wind energy generates electricity from turbines installed at sea, and floating wind technology is still nascent globally as of 2026. The Goto floating wind farm off Nagasaki is one of the world's first commercial-scale floating wind projects.",
-        "The resource is large: the Philippines has assessed offshore wind potential of 178 GW as of 2026, and Japan targets 30-45 GW of offshore wind by 2040. Japan's offshore wind deployment still lags far behind the UK, China and Northern Europe.",
-        "By mid-2026 the Philippine DOE had awarded 92 to 95 offshore wind service contracts, over 68 GW, all still in development. First commercial operations in the Philippines are targeted for 2028-2030, and major players include Copenhagen Infrastructure Partners and ACEN. The country lacks port facilities for offshore wind at scale. In Japan, areas were designated as promotion zones under the 2019 Renewable Energy Sea Area Use Act. On 27 August 2025 Mitsubishi withdrew from 1.76 GW of Round 1 projects in Akita and Chiba, and the government plans to re-auction them."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1972",
-          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6046094",
-            "title": "Power from the ocean winds"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1990",
-          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
-            "title": "List of offshore wind farms in Sweden"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1991",
-          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
-          "confidence": "high",
-          "source": {
-            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
-            "title": "The world's first offshore wind farm is retiring"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-12-11",
-          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
-            "title": "Horns Rev Offshore Wind Farm"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2010-12",
-          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
-          "confidence": "high",
-          "source": {
-            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
-            "title": "European Offshore Wind Power Market Increases by 51%"
-          }
-        }
-      ]
-    },
     "tech:offshore-wind-energy-development-cc938eca-45e7-4e28-a3b9-637a45e75390": {
       "level": 9,
       "explainer": "offshore-wind-energy",
@@ -9407,160 +9246,120 @@
         }
       ]
     },
-    "tech:post-quantum-cryptography-pqc-bb2f7caf-9362-4b1c-884f-68970a7b0757": {
-      "level": 9,
-      "explainer": "post-quantum-cryptography",
+    "tech:autonomous-marine-vessels-c3aeecec-6bcf-471f-99d2-591450771034": {
+      "level": 8,
+      "explainer": "autonomous-cargo-vessels",
       "explainer_text": {
-        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
-        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
+        "headline": "On an unmanned cargo ship, software spots a collision risk and changes course.",
+        "caption": "Singapore is testing autonomous and remotely operated vessels in its strait, a route used by over 1,000 vessels daily."
       },
       "description": [
-        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
-        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
-        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
+        "AI navigation on an autonomous cargo vessel processes sensor data in real time for route optimization, collision avoidance and weather routing. Current implementations are hybrid, with remote human oversight from shore control centers that are able to intervene when the onboard systems need help.",
+        "Early deployments are phased, starting on short coastal routes and enclosed waterways before any move to transoceanic voyages. Several maritime nations have regulatory frameworks and testing zones for autonomous ship trials, and industry builds the standards that these trials rely on. As of June 2026, ABS and its partners study only a conditional unmanned bridge for open-ocean passage, and the IMO MASS Code, adopted in May 2026, is non-mandatory.",
+        "The Yara Birkeland, christened on 29 April 2022, sails with an onboard crew and remains in testing toward autonomous operation, according to Kongsberg in 2024. Clippership is building a 24-metre wind-powered autonomous cargo vessel, with a launch planned for late 2026."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1978-04-15",
-          "event": "R. J. McEliece (JPL) described a public-key cryptosystem based on algebraic coding theory, the origin of code-based PQC.",
-          "confidence": "low",
+          "level": 2,
+          "reached_on": "2012-09",
+          "event": "The EU-funded MUNIN project began on 2012-09-01 under Fraunhofer CML. It formulated a concept for an unmanned merchant ship with onboard autonomous operation and a shore control centre.",
+          "confidence": "medium",
           "source": {
-            "url": "https://ipnpr.jpl.nasa.gov/progress_report/42-44/44N.html",
-            "title": "A Public-Key Cryptosystem Based On Algebraic Coding Theory (DSN Progress Report 42-44)"
+            "url": "https://cordis.europa.eu/project/id/314286/reporting",
+            "title": "Final Report Summary - MUNIN (Maritime Unmanned Navigation through Intelligence in Networks)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2014-09",
+          "event": "MUNIN partners from four countries ran the first simulator trials of the unmanned-ship control concepts at the Maritime Simulation Centre Warnemünde. Scenarios covered machinery fault handling and collision detection and avoidance from a shore control centre.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://idw-online.de/en/news604421",
+            "title": "Internationale Forschung in Warnemünde zur Steuerung unbemannter Schiffe"
           }
         },
         {
           "level": 4,
-          "reached_on": "2014-08",
-          "event": "Bos, Costello, Naehrig and Stebila built a ring-LWE key exchange into TLS cipher suites in OpenSSL and benchmarked it against ECDH with the Apache web server, as a lattice-based post-quantum handshake.",
+          "reached_on": "2015-08",
+          "event": "MUNIN finished prototypes of an advanced sensor module, an autonomous navigation system, an autonomous engine control system and a shore control centre, and validated them together mainly in simulators.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.microsoft.com/en-us/research/publication/post-quantum-key-exchange-for-the-tls-protocol-from-the-ring-learning-with-errors-problem/",
-            "title": "Post-quantum Key Exchange for the TLS Protocol from the Ring Learning with Errors Problem"
+            "url": "https://cordis.europa.eu/project/id/314286/reporting",
+            "title": "Final Report Summary - MUNIN (Maritime Unmanned Navigation through Intelligence in Networks)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-11-28",
+          "event": "Wärtsilä ran a full automated dock-to-dock trial on the Norled ferry Folgefonn, in front of the Norwegian Maritime Authority, with the ferry sailing between three ports without human intervention.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.wartsila.com/media/news/28-11-2018-wartsila-achieves-notable-advances-in-automated-shipping-with-latest-successful-tests-2332144",
+            "title": "Wärtsilä achieves notable advances in automated shipping with latest successful tests"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2019-09",
+          "event": "NYK ran its Sherpa System for Real ship on the car carrier Iris Leader (China to Japan, 2019-09-14 to 20). The system detected another vessel, avoided it and returned to route, with crew aboard.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.freightwaves.com/news/nyk-successfully-trials-wholly-autonomous-ocean-going-car-carrier",
+            "title": "NYK successfully trials wholly autonomous ocean-going car carrier"
           }
         },
         {
           "level": 7,
-          "reached_on": "2016-07",
-          "event": "Google ran the CECPQ1 experiment (NewHope plus X25519) in Chrome with Google servers and measured latency, finding no unexpected impediment to deployment.",
+          "reached_on": "2021-05",
+          "event": "Pola Rise specialists ran the general cargo ship Pola Anfisa in remote-control and autonomous modes for about an hour in the Sea of Azov, then returned control to the ship. It was part of the MARINET a-Navigation trial on commercial vessels.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.imperialviolet.org/2016/11/28/cecpq1.html",
-            "title": "CECPQ1 results"
+            "url": "https://www.comnews.ru/digital-economy/content/214431/2021-05-11/2021-w19/sitronics-kt-prodemonstrirovala-avtonomnoe-sudovozhdenie-realnykh-usloviyakh",
+            "title": "Sitronics KT продемонстрировала автономное судовождение в реальных условиях"
           }
         },
         {
           "level": 8,
-          "reached_on": "2022-04-08",
-          "event": "OpenSSH 9.0 made the hybrid Streamlined NTRU Prime + x25519 key exchange the default in ssh and sshd.",
+          "reached_on": "2026-01-26",
+          "event": "The containership Genbu received ClassNK certification for autonomous operation (2026-01-26) and MLIT certification of its crewless navigation system (2026-01-28). It began regular Kobe–Yokohama–Tokyo service on 2026-01-30 with Level 4-equivalent autonomous navigation.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.openssh.org/txt/release-9.0",
-            "title": "OpenSSH 9.0 release notes"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-10",
-          "event": "Hybrid X25519MLKEM768 is on by default in Chrome, Firefox, Go, OpenSSL and Apple OSes, and a majority of human traffic to Cloudflare uses post-quantum key exchange.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.cloudflare.com/pq-2025",
-            "title": "The state of the post-quantum Internet in 2025"
+            "url": "https://tnfsa.nippon-foundation.or.jp/news/13268558",
+            "title": "Genbu begins regular service with Level 4-equivalent autonomous navigation"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2021,
-          "statement": "U.S. National Institute of Standards and Technology will recommend new guidelines in 2021 to help organizations transition to new cryptography standards.",
+          "year": 2023,
+          "statement": "Uncrewed, or AI-driven, shipments are emerging as a viable option to move goods and people on the water.",
           "verdict": "persisted",
           "about": {
-            "title": "Updating Post-Quantum Cryptography Standards",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-348"
-        },
-        {
-          "year": 2022,
-          "statement": "Quantum computing poses a serious risk to current cryptography standards, as they are able to solve much more complex problems than what classical computers can tackle today.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Updating Post-Quantum Cryptography Standards",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-441"
-        },
-        {
-          "year": 2023,
-          "statement": "Q-day: the day quantum computers break the internet.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Quantum Resistant Cryptography",
+            "title": "Ocean-Faring Drones",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-447"
-        },
-        {
-          "year": 2023,
-          "statement": "Postquantum Cryptography: innovation trigger, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-006"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-411"
         },
         {
           "year": 2024,
-          "statement": "Experts predict that quantum computers, which could mature within five to 20 years, will have significant implications for cybersecurity because of their ability to break existing encryption methods and digital signatures.",
+          "statement": "Ocean-faring drones, comprised of both unmanned surface vessels (USVs) or autonomous underwater vehicles (AUVs) are changing the nature of exploits across the seas.",
           "verdict": null,
           "about": {
-            "title": "Postquantum Cryptography",
+            "title": "Ocean-Faring Drones",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2025-005"
-        },
-        {
-          "year": 2024,
-          "statement": "Deloitte predicts that the number of companies, and the dollars spent, working on implementing post quantum cryptography standards will quadruple in 2025 compared with 2023.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2025-016"
-        },
-        {
-          "year": 2024,
-          "statement": "“Q-Day” refers to the threshold when quantum computers can crack traditional internet-securing encryption protocols.",
-          "verdict": null,
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-485"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-426"
         },
         {
           "year": 2025,
-          "statement": "The emergence of quantum computing presents new opportunities.",
+          "statement": "Ocean-faring drones, including unmanned surface vessels (USVs) and autonomous underwater vehicles (AUVs), are transforming maritime industries.",
           "verdict": null,
           "about": {
-            "title": "Quantum Resistant Cryptography",
+            "title": "Ocean-Faring Drones",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-137"
-        },
-        {
-          "year": 2025,
-          "statement": "While white hat teams attempt to break encryption, other researchers are working on developing quantum-safe cryptography to replace the widely-used encryption methods that secure much of today’s digital information.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-416"
         }
       ]
     }
