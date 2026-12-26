@@ -8,7 +8,7 @@
     "url": "https://www.portofrotterdam.com/en",
     "locale": "en",
     "sector": "Port authority",
-    "summary": "The Port Authority develops, runs and secures the port of Rotterdam, from the Maasvlakte to Dordrecht. This map links outside changes to the parts of the port they touch. It also says which of the four futures of the port each change points to. That last step is our reading.",
+    "summary": "The Port Authority develops, runs and secures the port of Rotterdam, from the Maasvlakte to Dordrecht. This map links outside changes to the parts of the port they touch. It also says which of the four futures of the port each change points to. That last step is our reading. It is an independent map from public pages. The Port Authority did not make it or check it.",
     "latest_read": {
       "sentences": [
         {
@@ -61,7 +61,7 @@
   "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n      \n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n    \n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"1\" cy=\"4\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"1 4\" style=\"--x:14.285714285714286%;--y:35.714285714285715%;animation-delay:0ms\" d=\"M.5 3.25L6 0L8.75 1.625L10.5 .625A1 1 0 0 1 11.5 2.357L8.75 3.935L6 2.31L1.5 4.982A1 1 0 0 1 .5 3.25Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"1\" cy=\"7.25\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"1 7.25\" style=\"--x:14.285714285714286%;--y:58.92857142857143%;animation-delay:85ms\" d=\"M.5 6.375L3.25 4.75L6 6.375L10.5 3.75A1 1 0 0 1 11.5 5.482L6 8.685L3.25 7.06L1.5 8.107A1 1 0 0 1 .5 6.375Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"1\" cy=\"10.375\" r=\".32\" opacity=\"0\" style=\"animation-delay:170ms\"/><path data-seed=\"1 10.375\" style=\"--x:14.285714285714286%;--y:81.25%;animation-delay:170ms\" d=\"M.5 9.5L3.25 7.875L6 9.5L10.5 6.875A1 1 0 0 1 11.5 8.607L6 11.81L3.25 10.185L1.5 11.232A1 1 0 0 1 .5 9.5Z\"/></g></svg>",
   "translations": {
     "nl": {
-      "The Port Authority develops, runs and secures the port of Rotterdam, from the Maasvlakte to Dordrecht. This map links outside changes to the parts of the port they touch. It also says which of the four futures of the port each change points to. That last step is our reading.": "Het Havenbedrijf ontwikkelt, beheert en beveiligt de haven van Rotterdam, van de Maasvlakte tot Dordrecht. Deze kaart koppelt veranderingen van buiten aan de delen van de haven die ze raken. Ze zegt ook naar welke van de vier toekomsten van de haven elke verandering wijst. Die laatste stap is onze lezing.",
+      "The Port Authority develops, runs and secures the port of Rotterdam, from the Maasvlakte to Dordrecht. This map links outside changes to the parts of the port they touch. It also says which of the four futures of the port each change points to. That last step is our reading. It is an independent map from public pages. The Port Authority did not make it or check it.": "Het Havenbedrijf ontwikkelt, beheert en beveiligt de haven van Rotterdam, van de Maasvlakte tot Dordrecht. Deze kaart koppelt veranderingen van buiten aan de delen van de haven die ze raken. Ze zegt ook naar welke van de vier toekomsten van de haven elke verandering wijst. Die laatste stap is onze lezing. Dit is een onafhankelijke kaart op basis van openbare pagina's. Het Havenbedrijf heeft de kaart niet gemaakt en niet gecontroleerd.",
       "Port authority": "Havenbedrijf",
       "Of 42 outside changes, eleven point to Protective Markets in our reading, and nineteen point to none of the four futures.": "Van de 42 veranderingen van buiten wijzen er volgens onze lezing elf naar Protective Markets. Negentien wijzen naar geen van de vier toekomsten.",
       "Two of the largest shipping lines cut port calls from early 2027, and the new routes are still open.": "Twee van de grootste rederijen doen vanaf begin 2027 minder vaak havens aan, en de nieuwe routes liggen nog open.",
@@ -5306,7 +5306,7 @@
       "added_at": "2026-12-23"
     }
   ],
-  "built_at": "2026-12-24T16:46:30.290Z",
+  "built_at": "2026-12-25T21:09:55.743Z",
   "implications": [
     {
       "id": "imp-accelerator-act-vote-sc-regional",
@@ -6773,7 +6773,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:netherlands-rotterdam",
-    "checked_at": "2026-12-24T16:46:30.273Z",
+    "checked_at": "2026-12-25T21:09:55.720Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -6924,6 +6924,15 @@
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
+      "explainer_text": {
+        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
+        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
+      },
+      "description": [
+        "These platforms continuously scan multiple media channels, including social networks, messaging apps, news outlets, and forums, to identify patterns of coordinated influence campaigns. Core techniques involve network analysis for synchronized posting, natural language processing for narrative propagation, and machine learning models trained to recognize inauthentic activity. They distinguish organic discourse from orchestrated campaigns designed to manipulate opinion, sow discord, or undermine trust.",
+        "This capability allows defense and government organizations to detect influence operations early, before narratives become entrenched. It also supports counter-messaging strategies, such as pre-exposing populations to weakened disinformation to build resilience. Foreign interference campaigns have amplified divisions and undermined electoral integrity in democratic processes, making these platforms increasingly relevant.",
+        "Early deployments are primarily within military intelligence and national security agencies. Research institutions and technology companies are developing parallel systems for studying information warfare. Notably, in February 2026, NATO NCIA selected a consortium to build an Information Environment Assessment Capability, integrating media monitoring, narrative intelligence, and trend detection."
+      ],
       "history": [
         {
           "level": 1,
@@ -7077,6 +7086,15 @@
     "tech:post-quantum-cryptography-41018b06-963b-47f8-98a6-10cae2661d6f": {
       "level": 9,
       "explainer": "post-quantum-cryptography",
+      "explainer_text": {
+        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
+        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
+      },
+      "description": [
+        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
+        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
+        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
+      ],
       "history": [
         {
           "level": 1,
@@ -7225,6 +7243,15 @@
     "tech:post-quantum-cryptography-4392a6e4-3c15-4c2d-8ccf-0ea3e766b86c": {
       "level": 9,
       "explainer": "post-quantum-cryptography",
+      "explainer_text": {
+        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
+        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
+      },
+      "description": [
+        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
+        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
+        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
+      ],
       "history": [
         {
           "level": 1,
@@ -7373,6 +7400,15 @@
     "tech:post-quantum-cryptography-5303cdca-7bb4-4bb0-b60c-9494fe70e585": {
       "level": 9,
       "explainer": "post-quantum-cryptography",
+      "explainer_text": {
+        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
+        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
+      },
+      "description": [
+        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
+        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
+        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
+      ],
       "history": [
         {
           "level": 1,
@@ -7518,6 +7554,173 @@
         }
       ]
     },
+    "tech:logistics-control-tower-platforms-5a0df4b0-2e6f-4d1f-a5b0-5c3037af1b2d": {
+      "level": 7,
+      "explainer": "logistics-control-tower-platforms",
+      "explainer_text": {
+        "headline": "A control tower merges siloed logistics data and flags potential disruptions before teams have to react.",
+        "caption": "Teams can focus on the critical exceptions, which speeds up resolution and reduces costly delays."
+      },
+      "description": [
+        "Logistics control tower platforms act as central command centers for global supply chains, integrating data from various sources like TMS, ERP, WMS, and IoT sensors. This aggregation provides a unified, real-time view of operations across different carriers, modes, and regions, moving beyond siloed traditional systems.",
+        "The core value lies in shifting from reactive to proactive management. By analyzing historical data and external factors, these platforms offer predictive ETAs and automatically flag potential disruptions. This exception-based approach allows teams to focus on critical issues, accelerating problem resolution and reducing costly delays. Enhanced visibility and responsiveness are crucial for industries with just-in-time or perishable goods, leading to lower inventory costs and improved customer satisfaction.",
+        "Major logistics providers and enterprise shippers widely adopt these platforms for managing complex, global networks. They have proven essential during supply chain volatility, enabling rapid rerouting and inventory reallocation. Future developments include carbon tracking, autonomous decision-making for routine exceptions, and blockchain integration, positioning control towers as intelligent orchestration layers for more resilient and responsive supply chains."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "2003",
+          "event": "Exel puts its Logistic Control Tower (LCT) into operation on the Parcelhouse/IBM Control Tower Solution. The LCT lets Exel manage multiple providers from one hub with real-time red-flagging of deviations. Implementation began in 2003, and Alfa Laval was the first Exel customer served by it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.logisticsmanager.com/348-ground-control/",
+            "title": "Ground control"
+          }
+        }
+      ]
+    },
+    "tech:digital-freight-marketplaces-and-dynamic-pricing-6c4c9df4-21c8-4cfb-abe8-765c99360023": {
+      "level": 9,
+      "explainer": "digital-freight-marketplaces-and-dynamic-pricing",
+      "explainer_text": {
+        "headline": "An algorithm matches shippers with carriers and prices each load as the market moves.",
+        "caption": "Shippers get instant quotes, and smart contracts automate booking, payment and documents."
+      },
+      "description": [
+        "Digital freight marketplaces are online platforms that directly connect shippers with carriers, replacing traditional brokerage models with algorithmic matching and dynamic pricing. These systems aggregate freight demand and supply, using algorithms to optimize pairings based on factors like route, timing, and cargo specifics. Dynamic pricing adjusts rates in real-time according to market conditions, while smart contracts automate booking, payment, and documentation processes.",
+        "These platforms address long-standing inefficiencies in the freight industry, such as information asymmetry and market fragmentation. By providing price transparency and instant quoting, they enable shippers to find better rates and capacity more quickly. For carriers, especially smaller ones, marketplaces offer access to a wider customer base and reduce administrative burdens. The automation of transactions minimizes errors and speeds up settlements, while the data generated aids in network-wide optimization and asset utilization.",
+        "The technology has seen significant adoption, particularly in full-truckload shipping, with several platforms handling substantial transaction volumes. While traditional brokerage still dominates for complex shipments, digital marketplaces are increasingly integrated with other supply chain systems and exploring advanced features like predictive analytics. Their role as essential logistics infrastructure is solidifying, driving efficiency and better asset utilization across global supply chains."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1998-07-14",
+          "event": "IBM filed a patent for an electronic exchange where carriers post asks (capacity, minimum price) and shippers post bids (load, price), and a clearinghouse matches them by double auction.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6035289",
+            "title": "US6035289A - Method and apparatus for electronic trading of carrier cargo capacity"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2000-10",
+          "event": "FreightWise began a controlled launch of an internet truckload exchange: shippers bid on carrier-posted capacity, with online settlement and payment guarantee.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.truckinginfo.com/news/freightwise-exchange-debuts-on-web",
+            "title": "FreightWise exchange debuts on web"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2004-02",
+          "event": "uShip launched an online freight marketplace where shippers post loads, carriers place competing bids, and the deal and payment are completed online.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ttnews.com/articles/itech-striking-freight-deals-online",
+            "title": "iTECH: Striking Freight Deals Online"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024-11",
+          "event": "Several suppliers offer automated matching, instant booking and automated tendering and acceptance (Uber Freight, C.H. Robinson, RXO, Parade, Flexport/Convoy, Transfix); Uber Freight reported about $1.27B freight gross bookings in Q4 2024.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.logisticsmgmt.com/article/2024_digital_freight_matching_roundtable_evolving_for_a_digitized_future/technology",
+            "title": "2024 Digital Freight Matching Roundtable: Evolving for a digitized future"
+          }
+        }
+      ]
+    },
+    "tech:hyperautomated-warehousing-753e6b58-1079-4e56-aec6-42deec241ac2": {
+      "level": 7,
+      "explainer": "hyperautomated-warehousing",
+      "explainer_text": {
+        "headline": "In a dark warehouse, stored goods travel to a robot arm, so no one has to walk the aisles.",
+        "caption": "Software coordinates storage, transport and picking around the clock, though current sites often keep a small crew for exceptions and maintenance."
+      },
+      "description": [
+        "Hyperautomated warehousing addresses escalating labor costs, space constraints, and demand for faster fulfillment through facilities where autonomous mobile robots (AMRs), automated storage and retrieval systems (AS/RS), and AI orchestration software operate without human intervention. These \"dark warehouses\" leverage sensors and spatial mapping for navigation, integrating robotic arms for picking, AMRs for transport, and AS/RS for dense storage. Machine learning algorithms continuously optimize operations based on real-time data.",
+        "The business case includes 24/7 operations, improved space utilization (potentially 40-50% reduction in footprint), higher order accuracy, and increased throughput. Enhanced visibility into inventory and operations enables predictive maintenance and dynamic workflow adjustments. Early adopters in e-commerce, grocery delivery, and 3PL are deploying these facilities, particularly for high-volume products.",
+        "While upfront capital remains substantial, declining automation costs and AI advances are broadening economic viability. Current deployments often retain small human crews for exception handling and maintenance, indicating a hybrid model may persist. The trajectory points toward systems capable of handling greater product variety and integrating with autonomous delivery, forming a foundation for autonomous supply chains."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1956-11",
+          "event": "A New Departure ad in Scientific American described a 'magic warehouse' in which electronic control received, checked, assembled, packed and shipped orders untouched by human hands. This is an early statement of the fully automated warehouse idea, with no application worked out.",
+          "confidence": "low",
+          "source": {
+            "url": "https://gizmodo.com/the-futuristic-automated-warehouse-of-1956-was-all-smil-1070624879",
+            "title": "The Futuristic Automated Warehouse of 1956 Was All Smiles"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2002",
+          "event": "Kiva's robotic warehouse technology began as diagrams and queuing-theory equations, with no physical test yet.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
+            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2008-07",
+          "event": "Kiva (then Distrobot) built its first robot models, metal boxes on wheels that moved between points, before navigation and collision detection existed.",
+          "confidence": "low",
+          "source": {
+            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
+            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2012-12",
+          "event": "Symbotic (formerly CasePick Systems) autonomous rovers converted C&S Wholesale Grocers' Newburgh, N.Y. warehouse to full automation of case storage and retrieval, with no human touch after receiving. This was the first full system working in a real warehouse.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mmh.com/article/automated_warehouse_requires_no_human_touch_after_receiving",
+            "title": "Automated warehouse requires no human touch after receiving"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-09",
+          "event": "JD.com announces completion of its Shanghai 'Asia No 1' warehouse with receiving, storage, packaging and sorting fully automatic, using about 1,000 robots.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://subsites.chinadaily.com.cn/jiading/2017-10/16/c_709096.htm",
+            "title": "JD.com completes first unmanned warehouse in Shanghai"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Smart warehouses are technologically advanced facilities that leverage automation, AI, and real-time data analytics to optimize inventory management and streamline the entire supply chain process.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Warehouses",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-674"
+        },
+        {
+          "year": 2025,
+          "statement": "Smart warehouses are optimizing efficiency in supply chains, reducing human intervention, and introducing innovations like quantum computing and gesture-based control.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Warehouses",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-655"
+        }
+      ]
+    },
     "tech:supply-chain-digital-twins-7a4bf360-94b8-4279-9ce7-81ced54fe73b": {
       "level": 7,
       "explainer": "supply-chain-digital-twins",
@@ -7655,6 +7858,111 @@
         }
       ]
     },
+    "tech:underwater-detection-systems-f6689387-bfb7-4fb4-86a3-2fdf32ae19b6": {
+      "level": 9,
+      "explainer": "underwater-detection-systems",
+      "explainer_text": {
+        "headline": "Networked hydrophones detect a vessel by the sound it sends through the water.",
+        "caption": "Detections can feed surface fleet command systems, so naval forces can coordinate a response in shallow coastal waters."
+      },
+      "description": [
+        "These systems represent a critical evolution in maritime defense, combining advanced sensor technologies with autonomous platforms to monitor and protect coastal waters and strategic maritime infrastructure. They integrate multiple detection modalities, including active and passive sonar arrays, magnetic anomaly detectors (MAD), and electro-optical sensors, to create comprehensive underwater surveillance networks. Modern deployable sonar arrays can be rapidly positioned on the seabed or suspended in the water column, using networked hydrophones to detect acoustic signatures from submarines, unmanned underwater vehicles, and surface vessels. Autonomous underwater vehicles (AUVs) equipped with side-scan sonar and synthetic aperture sonar patrol designated zones, mapping the seafloor while simultaneously searching for anomalous objects or movements.",
+        "Littoral navies face unique challenges in defending shallow coastal waters, port approaches, and critical infrastructure. Traditional deep-water anti-submarine warfare systems often prove less effective in complex littoral environments. Underwater detection systems address these limitations by providing persistent, multi-layered surveillance tailored to shallow-water conditions. The modular nature of these systems allows naval forces to scale deployments based on threat levels and operational requirements, while their ability to integrate detections with surface fleet command systems enables coordinated responses.",
+        "Current deployments indicate growing adoption among nations with extensive coastlines and strategic chokepoints to defend. Several maritime nations have established permanent underwater surveillance networks around naval bases and commercial ports, while others maintain rapidly deployable systems for surge operations. The technology has proven particularly valuable in detecting small, quiet submarines and swimmer delivery vehicles. Industry analysts note increasing interest in machine learning algorithms that can improve classification accuracy and reduce false alarms."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1490",
+          "event": "Leonardo da Vinci described detecting vessels by ear with a tube inserted in the water.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Sonar",
+            "title": "Sonar"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1912",
+          "event": "Lewis Fry Richardson filed the first patent for an underwater echo-ranging device to detect objects, a month after the Titanic sank.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Sonar",
+            "title": "Sonar"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1914-04",
+          "event": "Fessenden demonstrated echo ranging from the Revenue Cutter Miami off Newfoundland, detecting an iceberg at about 3.2 km.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Sonar",
+            "title": "Sonar"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1917-06",
+          "event": "Boyle and Wood produced a prototype active sound submarine detector with quartz crystals, tested in mid-1917.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Sonar",
+            "title": "Sonar"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1920",
+          "event": "The Royal Navy tested active ASDIC (echo-ranging submarine detection) at sea in the cruiser HMS Antrim, refitted as an Asdic trials ship.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/HMS_Antrim_(1903)",
+            "title": "HMS Antrim (1903)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1951",
+          "event": "An experimental six-element hydrophone array was installed off Eleuthera, Bahamas, as the prototype of a fixed seabed surveillance array (SOSUS lineage).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Sound_Surveillance_System",
+            "title": "Sound Surveillance System"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1952-01",
+          "event": "The US Navy had the first full-size, 40-element operational seabed hydrophone array laid off Eleuthera, Bahamas.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Sound_Surveillance_System",
+            "title": "Sound Surveillance System"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1954",
+          "event": "The US Navy ordered ten more full seabed arrays from Western Electric, after the 1952 array and its successful tests.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Sound_Surveillance_System",
+            "title": "Sound Surveillance System"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2009-05",
+          "event": "Several suppliers (Kongsberg, Sonardyne, DSIT, SAES, NORBIT) sold harbour and infrastructure underwater detection sonar, with repeat orders from navies and energy operators.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Diver_detection_sonar",
+            "title": "Diver detection sonar"
+          }
+        }
+      ]
+    },
     "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
       "level": 8,
       "explainer": "autonomous-rail-operations-ato",
@@ -7703,6 +8011,15 @@
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
+      "explainer_text": {
+        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
+        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
+      },
+      "description": [
+        "These platforms offer integrated security for systems that combine digital control with physical processes, where cyber threats can lead to direct physical harm. They monitor both IT networks and operational technology (OT) systems, such as industrial control systems and SCADA, to detect anomalies, identify threats, and coordinate responses across both domains. Utilizing AI and machine learning, these platforms can identify attack patterns, correlate events between IT and OT, and automate threat responses while ensuring the safe operation of physical processes.",
+        "The technology addresses the specific security challenges of cyber-physical systems, where digital attacks can cause physical damage, safety hazards, or service disruptions. Unlike traditional IT security, these platforms account for the physical consequences of attacks and the distinct requirements of OT. They bridge this gap by providing unified protection that understands both the digital and physical aspects of the systems they secure.",
+        "At TRL 6, these platforms are being deployed in various applications, though integration and effectiveness are still developing. Challenges include the complexity of integrating IT and OT security, ensuring responses do not compromise safety, detecting sophisticated attacks, and managing system diversity. As cyber-physical systems become more prevalent and attacks increase, robust security becomes essential for protecting critical infrastructure and industrial systems."
+      ],
       "history": [
         {
           "level": 3,
@@ -7743,6 +8060,28 @@
             "url": "https://www.bankinfosecurity.com/claroty-nozomi-armis-top-cyber-physical-security-rankings-a-27632",
             "title": "Claroty, Nozomi, Armis Top Cyber-Physical Security Rankings"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Many of these exponentials will likely create industry disruption in 24 months or more, but there can be competitive opportunities for early adoption.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Cybersecurity",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2014-013"
+        },
+        {
+          "year": 2015,
+          "statement": "Cybercrime has traditionally been a two-dimensional problem: individuals hiding behind computer screens and hacking into the world’s information systems. That’s about to change as cybercrime goes 3D.",
+          "verdict": "faded",
+          "about": {
+            "title": "Cybersecurity",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2015-014"
         }
       ]
     },
@@ -7886,6 +8225,95 @@
             "title": "Developing the world's hottest heat pump ever"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Heat pumps are electric appliances that can both cool and heat buildings, and wider adoption could substantially reduce emissions",
+          "verdict": "hit",
+          "about": {
+            "title": "Heat pumps",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2024-009"
+        }
+      ]
+    },
+    "tech:smart-ports-and-automated-terminals-4487a75d-e563-45e2-a613-8d7265f22049": {
+      "level": 9,
+      "explainer": "smart-ports-and-automated-terminals",
+      "explainer_text": {
+        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
+        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
+      },
+      "description": [
+        "As of April 2026, Qingdao's automated container terminal, operated by Shandong Port Group, has set world productivity records 13 times. This facility utilizes automated guided vehicles (AGVs), robotic cranes, and AI-driven scheduling systems. Machine learning optimizes container placement in real time, with in-house systems reducing stacking turnover by 5.14%. The terminal's overall operational efficiency is 30% higher than traditional ports.",
+        "China is the leading nation in automated terminal development, with 60 such facilities as of January 2025 and a target of 90 by 2030. The country is actively exporting its automated port technology and supporting infrastructure development in other nations. COSCO Shipping's Xiamen Ocean Gate terminal, operational by July 2026, is notable for its fully independent intellectual property in automated cranes, AGVs, and unmanned trucks.",
+        "While hardware export is common, China is also exporting its terminal operating systems to ports in Brazil, Sri Lanka, Greece, Italy, and Turkey. Recent hardware additions include Kalmar hybrid automatic container carriers received by Victoria International Container Terminal in Melbourne in May 2026. The widespread adoption and continuous improvement in operational metrics confirm the technology's maturity."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1993",
+          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993",
+          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01-08",
+          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
+            "title": "China ranks first globally in number of intelligent ports"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The Race for Smart Ports",
+          "verdict": "persisted",
+          "about": {
+            "title": "The Race for Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-589"
+        },
+        {
+          "year": 2024,
+          "statement": "The congestion at ports that arose during the pandemic has begun to ease, but concerns about the future have companies looking for new shipping routes, new devices for monitoring congestion, new smart technology implementation, and new ways to expedite loading and unloading.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-672"
+        },
+        {
+          "year": 2025,
+          "statement": "Smart ports leverage advanced technologies to enhance operational efficiency, supply chain integration, and environmental sustainability.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-653"
+        }
       ]
     },
     "tech:supply-chain-digital-twins-2a04f09c-6245-45b5-a8f5-87b21f927b71": {
@@ -8022,6 +8450,61 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        }
+      ]
+    },
+    "tech:undersea-sensor-grids-seabed-infrastructure-5f8a764f-e91e-4f07-859c-54bbd6885363": {
+      "level": 7,
+      "explainer": "undersea-sensor-grids-seabed-infrastructure",
+      "explainer_text": {
+        "headline": "Networked seabed sensors turn separate detections into one submarine track.",
+        "caption": "The grid can keep watch over cable routes and chokepoints, but reliability and upkeep in harsh seas remain hard."
+      },
+      "description": [
+        "Undersea sensor grids and seabed infrastructure are distributed networks of acoustic, magnetic, and pressure sensors deployed on the seabed and critical undersea routes. These are networked via fiber, optical, or acoustic links to create comprehensive underwater surveillance systems. The grids provide persistent maritime domain awareness, enabling submarine tracking, undersea cable protection, and monitoring of strategic chokepoints.",
+        "This technology addresses the challenge of underwater surveillance by creating transparent ocean environments. Defense contractors and ocean technology companies are actively developing these systems, driven by growing underwater threats and the need for enhanced maritime defense. The ability to detect and track underwater threats is crucial for national security.",
+        "While significant progress has been made, ensuring network reliability, managing complex deployment logistics, and maintaining these systems in harsh marine environments remain key challenges. The technology represents an important evolution in maritime surveillance, but requires continued development to achieve the coverage and reliability needed for comprehensive monitoring. Success hinges on proving effectiveness and managing deployment costs."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1915-08-01",
+          "event": "Mitchell tests a wire loop at the end of Leith Pier. The loop detects a passing trawler through the induced current.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Alexander_Crichton_Mitchell",
+            "title": "Alexander Crichton Mitchell"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1915-08",
+          "event": "A submerged detection cable is laid on the seabed of the Firth of Forth to detect passing submarines by induced voltage (Mitchell's indicator loop).",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
+            "title": "Anti-submarine indicator loop"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1918-04-27",
+          "event": "Indicator loops at Dumpton Gap, Broadstairs, near Margate, start operating: first recorded use of the loops, before the Scapa Flow loop minefields.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://indicatorloops.com/loopworks.htm",
+            "title": "Indicator Loops"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1918-10-28",
+          "event": "Royal Navy indicator loop and hydrophones at Scapa Flow detect the German submarine UB-116; a controlled minefield sinks it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
+            "title": "Anti-submarine indicator loop"
+          }
         }
       ]
     },
@@ -8162,58 +8645,457 @@
         }
       ]
     },
-    "tech:post-quantum-cryptography-pqc-bb2f7caf-9362-4b1c-884f-68970a7b0757": {},
-    "tech:digital-freight-marketplaces-and-dynamic-pricing-6c4c9df4-21c8-4cfb-abe8-765c99360023": {
+    "tech:post-quantum-cryptography-pqc-bb2f7caf-9362-4b1c-884f-68970a7b0757": {
       "level": 9,
-      "explainer": "digital-freight-marketplaces-and-dynamic-pricing",
+      "explainer": "post-quantum-cryptography",
       "explainer_text": {
-        "headline": "An algorithm matches shippers with carriers and prices each load as the market moves.",
-        "caption": "Shippers get instant quotes, and smart contracts automate booking, payment and documents."
+        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
+        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
       },
       "description": [
-        "Digital freight marketplaces are online platforms that directly connect shippers with carriers, replacing traditional brokerage models with algorithmic matching and dynamic pricing. These systems aggregate freight demand and supply, using algorithms to optimize pairings based on factors like route, timing, and cargo specifics. Dynamic pricing adjusts rates in real-time according to market conditions, while smart contracts automate booking, payment, and documentation processes.",
-        "These platforms address long-standing inefficiencies in the freight industry, such as information asymmetry and market fragmentation. By providing price transparency and instant quoting, they enable shippers to find better rates and capacity more quickly. For carriers, especially smaller ones, marketplaces offer access to a wider customer base and reduce administrative burdens. The automation of transactions minimizes errors and speeds up settlements, while the data generated aids in network-wide optimization and asset utilization.",
-        "The technology has seen significant adoption, particularly in full-truckload shipping, with several platforms handling substantial transaction volumes. While traditional brokerage still dominates for complex shipments, digital marketplaces are increasingly integrated with other supply chain systems and exploring advanced features like predictive analytics. Their role as essential logistics infrastructure is solidifying, driving efficiency and better asset utilization across global supply chains."
+        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
+        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
+        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1998-07-14",
-          "event": "IBM filed a patent for an electronic exchange where carriers post asks (capacity, minimum price) and shippers post bids (load, price), and a clearinghouse matches them by double auction.",
+          "level": 1,
+          "reached_on": "1978-04-15",
+          "event": "R. J. McEliece (JPL) described a public-key cryptosystem based on algebraic coding theory, the origin of code-based PQC.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ipnpr.jpl.nasa.gov/progress_report/42-44/44N.html",
+            "title": "A Public-Key Cryptosystem Based On Algebraic Coding Theory (DSN Progress Report 42-44)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2014-08",
+          "event": "Bos, Costello, Naehrig and Stebila built a ring-LWE key exchange into TLS cipher suites in OpenSSL and benchmarked it against ECDH with the Apache web server, as a lattice-based post-quantum handshake.",
           "confidence": "medium",
           "source": {
-            "url": "https://patents.google.com/patent/US6035289",
-            "title": "US6035289A - Method and apparatus for electronic trading of carrier cargo capacity"
+            "url": "https://www.microsoft.com/en-us/research/publication/post-quantum-key-exchange-for-the-tls-protocol-from-the-ring-learning-with-errors-problem/",
+            "title": "Post-quantum Key Exchange for the TLS Protocol from the Ring Learning with Errors Problem"
           }
         },
         {
           "level": 7,
-          "reached_on": "2000-10",
-          "event": "FreightWise began a controlled launch of an internet truckload exchange: shippers bid on carrier-posted capacity, with online settlement and payment guarantee.",
+          "reached_on": "2016-07",
+          "event": "Google ran the CECPQ1 experiment (NewHope plus X25519) in Chrome with Google servers and measured latency, finding no unexpected impediment to deployment.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.truckinginfo.com/news/freightwise-exchange-debuts-on-web",
-            "title": "FreightWise exchange debuts on web"
+            "url": "https://www.imperialviolet.org/2016/11/28/cecpq1.html",
+            "title": "CECPQ1 results"
           }
         },
         {
           "level": 8,
-          "reached_on": "2004-02",
-          "event": "uShip launched an online freight marketplace where shippers post loads, carriers place competing bids, and the deal and payment are completed online.",
+          "reached_on": "2022-04-08",
+          "event": "OpenSSH 9.0 made the hybrid Streamlined NTRU Prime + x25519 key exchange the default in ssh and sshd.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.ttnews.com/articles/itech-striking-freight-deals-online",
-            "title": "iTECH: Striking Freight Deals Online"
+            "url": "https://www.openssh.org/txt/release-9.0",
+            "title": "OpenSSH 9.0 release notes"
           }
         },
         {
           "level": 9,
-          "reached_on": "2024-11",
-          "event": "Several suppliers offer automated matching, instant booking and automated tendering and acceptance (Uber Freight, C.H. Robinson, RXO, Parade, Flexport/Convoy, Transfix); Uber Freight reported about $1.27B freight gross bookings in Q4 2024.",
+          "reached_on": "2025-10",
+          "event": "Hybrid X25519MLKEM768 is on by default in Chrome, Firefox, Go, OpenSSL and Apple OSes, and a majority of human traffic to Cloudflare uses post-quantum key exchange.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.cloudflare.com/pq-2025",
+            "title": "The state of the post-quantum Internet in 2025"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "U.S. National Institute of Standards and Technology will recommend new guidelines in 2021 to help organizations transition to new cryptography standards.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Updating Post-Quantum Cryptography Standards",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-348"
+        },
+        {
+          "year": 2022,
+          "statement": "Quantum computing poses a serious risk to current cryptography standards, as they are able to solve much more complex problems than what classical computers can tackle today.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Updating Post-Quantum Cryptography Standards",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-441"
+        },
+        {
+          "year": 2023,
+          "statement": "Q-day: the day quantum computers break the internet.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-447"
+        },
+        {
+          "year": 2023,
+          "statement": "Postquantum Cryptography: innovation trigger, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-006"
+        },
+        {
+          "year": 2024,
+          "statement": "Experts predict that quantum computers, which could mature within five to 20 years, will have significant implications for cybersecurity because of their ability to break existing encryption methods and digital signatures.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2025-005"
+        },
+        {
+          "year": 2024,
+          "statement": "Deloitte predicts that the number of companies, and the dollars spent, working on implementing post quantum cryptography standards will quadruple in 2025 compared with 2023.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2025-016"
+        },
+        {
+          "year": 2024,
+          "statement": "“Q-Day” refers to the threshold when quantum computers can crack traditional internet-securing encryption protocols.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-485"
+        },
+        {
+          "year": 2025,
+          "statement": "The emergence of quantum computing presents new opportunities.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Resistant Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-137"
+        },
+        {
+          "year": 2025,
+          "statement": "While white hat teams attempt to break encryption, other researchers are working on developing quantum-safe cryptography to replace the widely-used encryption methods that secure much of today’s digital information.",
+          "verdict": null,
+          "about": {
+            "title": "Postquantum Cryptography",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
+        }
+      ]
+    },
+    "tech:industrial-carbon-capture-and-utilization-ccus-fde952b4-8bab-4b7b-9749-040853d2b762": {
+      "level": 7,
+      "explainer": "carbon-capture-utilisation-and-storage",
+      "explainer_text": {
+        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
+        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
+      },
+      "description": [
+        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
+        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
+        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1977-03",
+          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
+            "title": "1977: Cesare Marchetti coins term geoengineering"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2007",
+          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
           "confidence": "low",
           "source": {
-            "url": "https://www.logisticsmgmt.com/article/2024_digital_freight_matching_roundtable_evolving_for_a_digitized_future/technology",
-            "title": "2024 Digital Freight Matching Roundtable: Evolving for a digitized future"
+            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
+            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009",
+          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
+            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Climate technologies include carbon capture, utilization, and storage (CCUS); carbon removals; natural climate solutions; circular technologies; alternative proteins and agriculture; water and biodiversity solutions and adaptation; and technologies to track net-zero progress.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Climate technologies (CCUS, carbon removal, circularity)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-028"
+        },
+        {
+          "year": 2024,
+          "statement": "Climate technologies beyond electrification and renewables cover technologies related to circularity and resources and carbon capture and removal.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Climate technologies (CCUS, carbon removal, circularity)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2024-022"
+        }
+      ]
+    },
+    "tech:green-ammonia-for-export-and-shipping-fuel-5f0f5092-ab9f-4604-af18-41094a0a9ddc": {
+      "level": 6,
+      "explainer": "green-ammonia-for-export-and-shipping-fuel",
+      "explainer_text": {
+        "headline": "Green ammonia is being developed to give ammonia two new jobs: carrying hydrogen exports and fuelling ships.",
+        "caption": "Existing ammonia transport gives it a base, but Australian efforts are still early and global rules for net-zero shipping fuels keep being deferred."
+      },
+      "description": [
+        "Green ammonia is being developed for dual purposes: as a carrier for hydrogen exports and as a fuel for maritime shipping. The existing global infrastructure for ammonia transport provides a foundation for its use in these applications. As of late 2026, several Australian initiatives are focused on producing green ammonia for export markets, particularly to Japan and Korea, supported by Australia's Guarantee of Origin scheme.",
+        "Despite these developments, the technology's adoption remains in the project stage. For instance, a significant project anticipated final investment decisions in 2027, with construction planned for 2028. A key impediment to broader deployment is the slow pace of international regulatory alignment. Decisions on frameworks for net-zero shipping fuels have been repeatedly deferred by the International Maritime Organization (IMO), with discussions set to continue into 2027, highlighting the challenges in establishing a clear regulatory path for green ammonia as a shipping fuel."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1976-04",
+          "event": "An APL-linked report described ocean thermal plant-ships making ammonia at sea from renewable power for delivery to the US.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.osti.gov/biblio/7294627",
+            "title": "Maritime and construction aspects of ocean thermal energy conversion (OTEC) plant ships: detailed report"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2013",
+          "event": "The University of Minnesota's West Central Research and Outreach Center brought online a wind-powered ammonia pilot plant using electrolytic hydrogen (built for fertiliser).",
+          "confidence": "low",
+          "source": {
+            "url": "https://issues.org/wind-ammonia-minnesota-kagan-reese/",
+            "title": "Harvesting Minnesota's Wind Twice"
+          }
+        }
+      ]
+    },
+    "tech:wind-assisted-ship-propulsion-wasp-b8674a0e-b6b5-4621-8e0b-425223ea20d6": {
+      "level": 7,
+      "explainer": "wind-assisted-ship-propulsion-wasp",
+      "explainer_text": {
+        "headline": "A spinning rotor on deck turns a side wind into forward push.",
+        "caption": "The main engine carries less load and burns less fuel, while automated controls adjust to the wind and the ship's course."
+      },
+      "description": [
+        "The maritime shipping industry faces mounting pressure to reduce its substantial carbon footprint. Wind-Assisted Ship Propulsion (WASP) technologies combine sailing principles with modern engineering, employing Flettner rotors, rigid wing sails, or suction wing systems to harness wind energy. Advanced automation and control systems enable these installations to operate efficiently without manual intervention, adjusting to wind and vessel course.",
+        "WASP addresses environmental concerns and economic pressures from volatile fuel prices and emissions regulations. These systems provide auxiliary propulsion, directly reducing main engine load and fuel consumption. Unlike alternative fuels, WASP can be retrofitted to existing vessels, making it attractive for operators seeking incremental improvements. Fuel savings vary by vessel type and route, with potential reductions exceeding 20% on favourable passages. Beyond cost savings, WASP helps companies meet compliance requirements and enhance sustainability credentials.",
+        "Early commercial deployments on various vessel classes have demonstrated WASP's viability. Several shipping companies are installing Flettner rotors and rigid wing sails, with real-world data validating projected fuel savings. WASP aligns with broader decarbonisation trends. As wind forecasting improves and installation costs decrease, wider adoption is anticipated. Integration with digital twins and AI-driven route optimisation promises further performance enhancements, potentially making wind assistance a standard feature on future merchant vessels."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1672-02",
+          "event": "Isaac Newton described the curved path of a spinning tennis ball in a letter to the Royal Society, the first account of the force on a spinning body in a flow.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Magnus_effect",
+            "title": "Magnus effect"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1922-09",
+          "event": "Anton Flettner applied for a German patent on a rotor ship that uses the Magnus effect for ship propulsion.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html",
+            "title": "Rotor sails put a new spin on Flettner"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1923",
+          "event": "The AVA Göttingen tested a rotating cylinder in a wind tunnel, showing the transverse force that rotor propulsion uses.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.dlr.de/en/media/publications/magazines/all-digital-magazines/dlrmagazine-177/a-voyage-of-rotating-cylinders",
+            "title": "A voyage of rotating cylinders"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1924-10",
+          "event": "Flettner's two-rotor schooner Buckau made its first voyages; Prandtl and Betz verified the propulsion on 1924-11-12.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.dlr.de/en/media/publications/magazines/all-digital-magazines/dlrmagazine-177/a-voyage-of-rotating-cylinders",
+            "title": "A voyage of rotating cylinders"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1926-05",
+          "event": "Baden-Baden (ex-Buckau) crossed the Atlantic from Germany to New York under rotor power, arriving 1926-05-09; IMarEST reports a fuel use of 12 t against 45 t for a comparable motor ship.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html",
+            "title": "Rotor sails put a new spin on Flettner"
+          }
+        }
+      ]
+    },
+    "tech:industrial-carbon-capture-utilization-and-storage-ccus-b4571c02-3eae-4a98-8ee6-6692dc7395e1": {
+      "level": 7,
+      "explainer": "carbon-capture-utilisation-and-storage",
+      "explainer_text": {
+        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
+        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
+      },
+      "description": [
+        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
+        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
+        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1977-03",
+          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
+            "title": "1977: Cesare Marchetti coins term geoengineering"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2007",
+          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
+          "confidence": "low",
+          "source": {
+            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
+            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009",
+          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
+            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Climate technologies include carbon capture, utilization, and storage (CCUS); carbon removals; natural climate solutions; circular technologies; alternative proteins and agriculture; water and biodiversity solutions and adaptation; and technologies to track net-zero progress.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Climate technologies (CCUS, carbon removal, circularity)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-028"
+        },
+        {
+          "year": 2024,
+          "statement": "Climate technologies beyond electrification and renewables cover technologies related to circularity and resources and carbon capture and removal.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Climate technologies (CCUS, carbon removal, circularity)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2024-022"
+        }
+      ]
+    },
+    "tech:green-hydrogen-production-51d9de49-6fd7-45a8-ade6-230f8277a5c1": {
+      "level": 7,
+      "explainer": "green-hydrogen-production",
+      "explainer_text": {
+        "headline": "Renewable electricity splits water into hydrogen and oxygen in an electrolyser.",
+        "caption": "The hydrogen carries no fossil carbon, and ports can ship it as liquid hydrogen or ammonia."
+      },
+      "description": [
+        "Green hydrogen is produced by using renewable electricity to split water into hydrogen through electrolysis. Scaling the process requires affordable renewable power purchase agreements, robust water supplies and Guarantee of Origin certification standards.",
+        "Ports retrofit terminals to export the output as liquid hydrogen or ammonia. In 2025 the World Bank approved US$134 million for port infrastructure at Pecém for a green hydrogen hub. In March 2025 the Casa dos Ventos project at Pecém, developed with TotalEnergies, targeted up to 160,000 t/yr of green hydrogen from 1.2GW of electrolysis and up to 900,000 t/yr of green ammonia. Earlier, in March 2021, Enegix announced a 3.4GW plant to produce more than 600,000 t/yr of green hydrogen.",
+        "In Brazil's northeast, multiple projects planned to make green hydrogen by electrolysis. As of July 2026, Casa dos Ventos led the Pecém projects, which held pre-contracts only. Final investment decisions at Pecém were pending, with most expected at the end of 2026. Decree No. 13.096 of 12 August 2026 regulated the low-carbon hydrogen framework, including PHBC tax credits with a cap of R$18.3 billion."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1891",
+          "event": "Poul la Cour proposed storing wind power as hydrogen and oxygen made by electrolysis of water.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Poul_la_Cour",
+            "title": "Poul la Cour"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1895",
+          "event": "Wind-turbine-driven electrolysis at Askov Folk High School produced hydrogen and oxygen stored in a gas tank and used to light the school, 1895 to 1902.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Poul_la_Cour",
+            "title": "Poul la Cour"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2004-07",
+          "event": "Utsira wind-hydrogen demonstration: two 600 kW wind turbines feeding a 48 kW electrolyser (10 Nm3/h) with hydrogen storage, inaugurated in summer 2004.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.equinor.com/news/archive/2004/04/15/FACTS",
+            "title": "Key information on the Utsira project"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2022-12-15",
+          "event": "EDP Brasil produced its first green hydrogen at its Pecém pilot plant, with a 3 MW solar plant feeding a 250 Nm3/h electrolyser.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://edp.com/en/europe/portugal/media/news/edp-produces-first-green-hydrogen-molecule-brazil",
+            "title": "EDP produces first green hydrogen molecule in Brazil"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2026-04-15",
+          "event": "White Martins opened its 5 MW Jacareí green hydrogen plant (alkaline electrolyser, wind and solar power) and sells about 800 t/yr to industrial customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cnnbrasil.com.br/infra/white-martins-lanca-primeira-planta-de-hidrogenio-verde-do-sudeste/",
+            "title": "White Martins lança primeira planta de hidrogênio verde do Sudeste"
           }
         }
       ]
@@ -8305,286 +9187,6 @@
         }
       ]
     },
-    "tech:wind-assisted-ship-propulsion-wasp-b8674a0e-b6b5-4621-8e0b-425223ea20d6": {
-      "level": 7,
-      "explainer": "wind-assisted-ship-propulsion-wasp",
-      "explainer_text": {
-        "headline": "A spinning rotor on deck turns a side wind into forward push.",
-        "caption": "The main engine carries less load and burns less fuel, while automated controls adjust to the wind and the ship's course."
-      },
-      "description": [
-        "The maritime shipping industry faces mounting pressure to reduce its substantial carbon footprint. Wind-Assisted Ship Propulsion (WASP) technologies combine sailing principles with modern engineering, employing Flettner rotors, rigid wing sails, or suction wing systems to harness wind energy. Advanced automation and control systems enable these installations to operate efficiently without manual intervention, adjusting to wind and vessel course.",
-        "WASP addresses environmental concerns and economic pressures from volatile fuel prices and emissions regulations. These systems provide auxiliary propulsion, directly reducing main engine load and fuel consumption. Unlike alternative fuels, WASP can be retrofitted to existing vessels, making it attractive for operators seeking incremental improvements. Fuel savings vary by vessel type and route, with potential reductions exceeding 20% on favourable passages. Beyond cost savings, WASP helps companies meet compliance requirements and enhance sustainability credentials.",
-        "Early commercial deployments on various vessel classes have demonstrated WASP's viability. Several shipping companies are installing Flettner rotors and rigid wing sails, with real-world data validating projected fuel savings. WASP aligns with broader decarbonisation trends. As wind forecasting improves and installation costs decrease, wider adoption is anticipated. Integration with digital twins and AI-driven route optimisation promises further performance enhancements, potentially making wind assistance a standard feature on future merchant vessels."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1672-02",
-          "event": "Isaac Newton described the curved path of a spinning tennis ball in a letter to the Royal Society, the first account of the force on a spinning body in a flow.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Magnus_effect",
-            "title": "Magnus effect"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1922-09",
-          "event": "Anton Flettner applied for a German patent on a rotor ship that uses the Magnus effect for ship propulsion.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html",
-            "title": "Rotor sails put a new spin on Flettner"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1923",
-          "event": "The AVA Göttingen tested a rotating cylinder in a wind tunnel, showing the transverse force that rotor propulsion uses.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.dlr.de/en/media/publications/magazines/all-digital-magazines/dlrmagazine-177/a-voyage-of-rotating-cylinders",
-            "title": "A voyage of rotating cylinders"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1924-10",
-          "event": "Flettner's two-rotor schooner Buckau made its first voyages; Prandtl and Betz verified the propulsion on 1924-11-12.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.dlr.de/en/media/publications/magazines/all-digital-magazines/dlrmagazine-177/a-voyage-of-rotating-cylinders",
-            "title": "A voyage of rotating cylinders"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1926-05",
-          "event": "Baden-Baden (ex-Buckau) crossed the Atlantic from Germany to New York under rotor power, arriving 1926-05-09; IMarEST reports a fuel use of 12 t against 45 t for a comparable motor ship.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html",
-            "title": "Rotor sails put a new spin on Flettner"
-          }
-        }
-      ]
-    },
-    "tech:underwater-detection-systems-f6689387-bfb7-4fb4-86a3-2fdf32ae19b6": {
-      "level": 9,
-      "explainer": "underwater-detection-systems",
-      "explainer_text": {
-        "headline": "Networked hydrophones detect a vessel by the sound it sends through the water.",
-        "caption": "Detections can feed surface fleet command systems, so naval forces can coordinate a response in shallow coastal waters."
-      },
-      "description": [
-        "These systems represent a critical evolution in maritime defense, combining advanced sensor technologies with autonomous platforms to monitor and protect coastal waters and strategic maritime infrastructure. They integrate multiple detection modalities, including active and passive sonar arrays, magnetic anomaly detectors (MAD), and electro-optical sensors, to create comprehensive underwater surveillance networks. Modern deployable sonar arrays can be rapidly positioned on the seabed or suspended in the water column, using networked hydrophones to detect acoustic signatures from submarines, unmanned underwater vehicles, and surface vessels. Autonomous underwater vehicles (AUVs) equipped with side-scan sonar and synthetic aperture sonar patrol designated zones, mapping the seafloor while simultaneously searching for anomalous objects or movements.",
-        "Littoral navies face unique challenges in defending shallow coastal waters, port approaches, and critical infrastructure. Traditional deep-water anti-submarine warfare systems often prove less effective in complex littoral environments. Underwater detection systems address these limitations by providing persistent, multi-layered surveillance tailored to shallow-water conditions. The modular nature of these systems allows naval forces to scale deployments based on threat levels and operational requirements, while their ability to integrate detections with surface fleet command systems enables coordinated responses.",
-        "Current deployments indicate growing adoption among nations with extensive coastlines and strategic chokepoints to defend. Several maritime nations have established permanent underwater surveillance networks around naval bases and commercial ports, while others maintain rapidly deployable systems for surge operations. The technology has proven particularly valuable in detecting small, quiet submarines and swimmer delivery vehicles. Industry analysts note increasing interest in machine learning algorithms that can improve classification accuracy and reduce false alarms."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1490",
-          "event": "Leonardo da Vinci described detecting vessels by ear with a tube inserted in the water.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Sonar",
-            "title": "Sonar"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1912",
-          "event": "Lewis Fry Richardson filed the first patent for an underwater echo-ranging device to detect objects, a month after the Titanic sank.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Sonar",
-            "title": "Sonar"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1914-04",
-          "event": "Fessenden demonstrated echo ranging from the Revenue Cutter Miami off Newfoundland, detecting an iceberg at about 3.2 km.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Sonar",
-            "title": "Sonar"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1917-06",
-          "event": "Boyle and Wood produced a prototype active sound submarine detector with quartz crystals, tested in mid-1917.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Sonar",
-            "title": "Sonar"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1920",
-          "event": "The Royal Navy tested active ASDIC (echo-ranging submarine detection) at sea in the cruiser HMS Antrim, refitted as an Asdic trials ship.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/HMS_Antrim_(1903)",
-            "title": "HMS Antrim (1903)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1951",
-          "event": "An experimental six-element hydrophone array was installed off Eleuthera, Bahamas, as the prototype of a fixed seabed surveillance array (SOSUS lineage).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Sound_Surveillance_System",
-            "title": "Sound Surveillance System"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1952-01",
-          "event": "The US Navy had the first full-size, 40-element operational seabed hydrophone array laid off Eleuthera, Bahamas.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Sound_Surveillance_System",
-            "title": "Sound Surveillance System"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1954",
-          "event": "The US Navy ordered ten more full seabed arrays from Western Electric, after the 1952 array and its successful tests.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Sound_Surveillance_System",
-            "title": "Sound Surveillance System"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2009-05",
-          "event": "Several suppliers (Kongsberg, Sonardyne, DSIT, SAES, NORBIT) sold harbour and infrastructure underwater detection sonar, with repeat orders from navies and energy operators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Diver_detection_sonar",
-            "title": "Diver detection sonar"
-          }
-        }
-      ]
-    },
-    "tech:hyperautomated-warehousing-753e6b58-1079-4e56-aec6-42deec241ac2": {
-      "level": 7,
-      "explainer": "hyperautomated-warehousing",
-      "explainer_text": {
-        "headline": "In a dark warehouse, stored goods travel to a robot arm, so no one has to walk the aisles.",
-        "caption": "Software coordinates storage, transport and picking around the clock, though current sites often keep a small crew for exceptions and maintenance."
-      },
-      "description": [
-        "Hyperautomated warehousing addresses escalating labor costs, space constraints, and demand for faster fulfillment through facilities where autonomous mobile robots (AMRs), automated storage and retrieval systems (AS/RS), and AI orchestration software operate without human intervention. These \"dark warehouses\" leverage sensors and spatial mapping for navigation, integrating robotic arms for picking, AMRs for transport, and AS/RS for dense storage. Machine learning algorithms continuously optimize operations based on real-time data.",
-        "The business case includes 24/7 operations, improved space utilization (potentially 40-50% reduction in footprint), higher order accuracy, and increased throughput. Enhanced visibility into inventory and operations enables predictive maintenance and dynamic workflow adjustments. Early adopters in e-commerce, grocery delivery, and 3PL are deploying these facilities, particularly for high-volume products.",
-        "While upfront capital remains substantial, declining automation costs and AI advances are broadening economic viability. Current deployments often retain small human crews for exception handling and maintenance, indicating a hybrid model may persist. The trajectory points toward systems capable of handling greater product variety and integrating with autonomous delivery, forming a foundation for autonomous supply chains."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1956-11",
-          "event": "A New Departure ad in Scientific American described a 'magic warehouse' in which electronic control received, checked, assembled, packed and shipped orders untouched by human hands. This is an early statement of the fully automated warehouse idea, with no application worked out.",
-          "confidence": "low",
-          "source": {
-            "url": "https://gizmodo.com/the-futuristic-automated-warehouse-of-1956-was-all-smil-1070624879",
-            "title": "The Futuristic Automated Warehouse of 1956 Was All Smiles"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2002",
-          "event": "Kiva's robotic warehouse technology began as diagrams and queuing-theory equations, with no physical test yet.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
-            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2008-07",
-          "event": "Kiva (then Distrobot) built its first robot models, metal boxes on wheels that moved between points, before navigation and collision detection existed.",
-          "confidence": "low",
-          "source": {
-            "url": "https://spectrum.ieee.org/amp/three-engineers-hundreds-of-robots-one-warehouse-2650250959",
-            "title": "Three Engineers, Hundreds of Robots, One Warehouse"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2012-12",
-          "event": "Symbotic (formerly CasePick Systems) autonomous rovers converted C&S Wholesale Grocers' Newburgh, N.Y. warehouse to full automation of case storage and retrieval, with no human touch after receiving. This was the first full system working in a real warehouse.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mmh.com/article/automated_warehouse_requires_no_human_touch_after_receiving",
-            "title": "Automated warehouse requires no human touch after receiving"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-10-09",
-          "event": "JD.com announces completion of its Shanghai 'Asia No 1' warehouse with receiving, storage, packaging and sorting fully automatic, using about 1,000 robots.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://subsites.chinadaily.com.cn/jiading/2017-10/16/c_709096.htm",
-            "title": "JD.com completes first unmanned warehouse in Shanghai"
-          }
-        }
-      ]
-    },
-    "tech:smart-ports-and-automated-terminals-4487a75d-e563-45e2-a613-8d7265f22049": {
-      "level": 9,
-      "explainer": "smart-ports-and-automated-terminals",
-      "explainer_text": {
-        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
-        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
-      },
-      "description": [
-        "As of November 2026, Singapore's Tuas Mega Port is consolidating its container operations into a single terminal, with a planned capacity of 65 million TEU. The terminal utilizes automated yard cranes and autonomous, AI-enabled guided vehicles (AGVs) for container movement, as reported by SAFETY4SEA and MPA. This consolidation aims to streamline operations for Singapore, the world's busiest transshipment hub, which handled 44.66 million TEU in 2025.",
-        "The port's development is structured in four phases, with full completion anticipated in the 2040s. Phase Two commenced construction on November 20, 2026, and is scheduled to begin operations in 2028. The 65 million TEU capacity remains a projected figure until the later phases are finalized, and the terminal described in November 2026 is still in its construction stages.",
-        "The implementation of autonomous systems in mega-ports is a growing trend, though challenges remain in scaling and integration. Research into readiness indices for such operations, like the one proposed for Southeast Asia, highlights the ongoing efforts to support advanced port technologies. The development at Tuas Port exemplifies a significant step towards highly automated port logistics."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "1993",
-          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1993",
-          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-01-08",
-          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
-            "title": "China ranks first globally in number of intelligent ports"
-          }
-        }
-      ]
-    },
     "tech:green-ammonia-export-infrastructure-121c9fa3-0b9b-4b31-91ad-7ab017b288b8": {
       "level": 8,
       "explainer": "green-ammonia-export-infrastructure",
@@ -8620,57 +9222,167 @@
         }
       ]
     },
-    "tech:undersea-sensor-grids-seabed-infrastructure-5f8a764f-e91e-4f07-859c-54bbd6885363": {
-      "level": 7,
-      "explainer": "undersea-sensor-grids-seabed-infrastructure",
+    "tech:integrated-counter-uas-detection-and-defeat-systems-7548b5f7-af5a-4fe4-88fc-6ca554ae7eb9": {
+      "level": 8,
+      "explainer": "integrated-counter-uas-detection-and-defeat-systems",
       "explainer_text": {
-        "headline": "Networked seabed sensors turn separate detections into one submarine track.",
-        "caption": "The grid can keep watch over cable routes and chokepoints, but reliability and upkeep in harsh seas remain hard."
+        "headline": "Radar, radio and optical sensors track one drone, then the system jams it or destroys it.",
+        "caption": "Operators can answer hostile drones in layers, with jamming or cyber means as soft-kill and lasers or interceptors as hard-kill."
       },
       "description": [
-        "Undersea sensor grids and seabed infrastructure are distributed networks of acoustic, magnetic, and pressure sensors deployed on the seabed and critical undersea routes. These are networked via fiber, optical, or acoustic links to create comprehensive underwater surveillance systems. The grids provide persistent maritime domain awareness, enabling submarine tracking, undersea cable protection, and monitoring of strategic chokepoints.",
-        "This technology addresses the challenge of underwater surveillance by creating transparent ocean environments. Defense contractors and ocean technology companies are actively developing these systems, driven by growing underwater threats and the need for enhanced maritime defense. The ability to detect and track underwater threats is crucial for national security.",
-        "While significant progress has been made, ensuring network reliability, managing complex deployment logistics, and maintaining these systems in harsh marine environments remain key challenges. The technology represents an important evolution in maritime surveillance, but requires continued development to achieve the coverage and reliability needed for comprehensive monitoring. Success hinges on proving effectiveness and managing deployment costs."
+        "Israel has developed integrated counter-UAS (C-UAS) systems that combine radar, RF detection, electro-optical tracking, and kinetic/electronic defeat methods. Companies like Rafael and Elbit offer solutions that detect, track, classify, and neutralize hostile drones. These systems have been refined through extensive operational use against threats originating from Gaza, Lebanon, and Iran, including weaponized commercial drones used for surveillance or attack.",
+        "The multi-layered approach leverages AI for threat classification and prioritization, employing both soft-kill (jamming, cyber) and hard-kill (laser, interceptor) mechanisms to counter the asymmetric threat posed by cheap, proliferating drones. This dual advantage, stemming from Israel's position as both a leading drone manufacturer and a frontline defender, provides unique insights into drone warfare.",
+        "The global market for counter-drone technology is expanding rapidly, driven by the widespread use of drones in recent conflicts. Israel's C-UAS solutions are experiencing surging export demand from nations facing similar asymmetric drone threats, indicating a mature and operationally validated technology."
       ],
       "history": [
         {
-          "level": 3,
-          "reached_on": "1915-08-01",
-          "event": "Mitchell tests a wire loop at the end of Leith Pier. The loop detects a passing trawler through the induced current.",
-          "confidence": "low",
+          "level": 6,
+          "reached_on": "2015-10",
+          "event": "IAI's ELTA unveiled Drone Guard at ADEX Seoul. It combines adapted 3-D radars, EO sensors and electronic-attack jamming. IAI said it had begun demonstrating it to potential customers.",
+          "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Alexander_Crichton_Mitchell",
-            "title": "Alexander Crichton Mitchell"
+            "url": "https://www.upi.com/Defense-News/2015/10/23/New-Israeli-anti-drone-counter-measure-makes-debut/4461445628183/",
+            "title": "New Israeli anti-drone counter-measure makes debut"
           }
         },
         {
-          "level": 5,
-          "reached_on": "1915-08",
-          "event": "A submerged detection cable is laid on the seabed of the Firth of Forth to detect passing submarines by induced voltage (Mitchell's indicator loop).",
-          "confidence": "low",
+          "level": 8,
+          "reached_on": "2018-08",
+          "event": "The UK Ministry of Defence selected Rafael's Drone Dome and ordered six systems (about $20m). The UK is Rafael's first customer for the system.",
+          "confidence": "high",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
-            "title": "Anti-submarine indicator loop"
+            "url": "https://en.globes.co.il/en/article-1001250393",
+            "title": "Rafael to sell 6 anti-drone systems to UK"
+          }
+        }
+      ]
+    },
+    "tech:offshore-wind-energy-development-cc938eca-45e7-4e28-a3b9-637a45e75390": {
+      "level": 9,
+      "explainer": "offshore-wind-energy",
+      "explainer_text": {
+        "headline": "A floating base lets a wind turbine work in deeper water.",
+        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
+      },
+      "description": [
+        "Offshore wind energy generates electricity from turbines installed at sea, and floating wind technology is still nascent globally as of 2026. The Goto floating wind farm off Nagasaki is one of the world's first commercial-scale floating wind projects.",
+        "The resource is large: the Philippines has assessed offshore wind potential of 178 GW as of 2026, and Japan targets 30-45 GW of offshore wind by 2040. Japan's offshore wind deployment still lags far behind the UK, China and Northern Europe.",
+        "By mid-2026 the Philippine DOE had awarded 92 to 95 offshore wind service contracts, over 68 GW, all still in development. First commercial operations in the Philippines are targeted for 2028-2030, and major players include Copenhagen Infrastructure Partners and ACEN. The country lacks port facilities for offshore wind at scale. In Japan, areas were designated as promotion zones under the 2019 Renewable Energy Sea Area Use Act. On 27 August 2025 Mitsubishi withdrew from 1.76 GW of Round 1 projects in Akita and Chiba, and the government plans to re-auction them."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1972",
+          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6046094",
+            "title": "Power from the ocean winds"
           }
         },
         {
           "level": 6,
-          "reached_on": "1918-04-27",
-          "event": "Indicator loops at Dumpton Gap, Broadstairs, near Margate, start operating: first recorded use of the loops, before the Scapa Flow loop minefields.",
+          "reached_on": "1990",
+          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
           "confidence": "medium",
           "source": {
-            "url": "https://indicatorloops.com/loopworks.htm",
-            "title": "Indicator Loops"
+            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
+            "title": "List of offshore wind farms in Sweden"
           }
         },
         {
           "level": 7,
-          "reached_on": "1918-10-28",
-          "event": "Royal Navy indicator loop and hydrophones at Scapa Flow detect the German submarine UB-116; a controlled minefield sinks it.",
+          "reached_on": "1991",
+          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
+          "confidence": "high",
+          "source": {
+            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
+            "title": "The world's first offshore wind farm is retiring"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002-12-11",
+          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
+            "title": "Horns Rev Offshore Wind Farm"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2010-12",
+          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
+          "confidence": "high",
+          "source": {
+            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
+            "title": "European Offshore Wind Power Market Increases by 51%"
+          }
+        }
+      ]
+    },
+    "tech:offshore-wind-energy-development-fd3d86bb-1aa2-4d30-b739-44daec9c3d1a": {
+      "level": 9,
+      "explainer": "offshore-wind-energy",
+      "explainer_text": {
+        "headline": "A floating base lets a wind turbine work in deeper water.",
+        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
+      },
+      "description": [
+        "Offshore wind energy generates electricity from turbines installed at sea, and floating wind technology is still nascent globally as of 2026. The Goto floating wind farm off Nagasaki is one of the world's first commercial-scale floating wind projects.",
+        "The resource is large: the Philippines has assessed offshore wind potential of 178 GW as of 2026, and Japan targets 30-45 GW of offshore wind by 2040. Japan's offshore wind deployment still lags far behind the UK, China and Northern Europe.",
+        "By mid-2026 the Philippine DOE had awarded 92 to 95 offshore wind service contracts, over 68 GW, all still in development. First commercial operations in the Philippines are targeted for 2028-2030, and major players include Copenhagen Infrastructure Partners and ACEN. The country lacks port facilities for offshore wind at scale. In Japan, areas were designated as promotion zones under the 2019 Renewable Energy Sea Area Use Act. On 27 August 2025 Mitsubishi withdrew from 1.76 GW of Round 1 projects in Akita and Chiba, and the government plans to re-auction them."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1972",
+          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Anti-submarine_indicator_loop",
-            "title": "Anti-submarine indicator loop"
+            "url": "https://www.osti.gov/biblio/6046094",
+            "title": "Power from the ocean winds"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1990",
+          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
+            "title": "List of offshore wind farms in Sweden"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1991",
+          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
+          "confidence": "high",
+          "source": {
+            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
+            "title": "The world's first offshore wind farm is retiring"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002-12-11",
+          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
+            "title": "Horns Rev Offshore Wind Farm"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2010-12",
+          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
+          "confidence": "high",
+          "source": {
+            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
+            "title": "European Offshore Wind Power Market Increases by 51%"
           }
         }
       ]
@@ -8746,221 +9458,6 @@
           "source": {
             "url": "https://rondo.com/news/rondo-energy-announces-worlds-highest-temperature-thermal-energy-storage",
             "title": "Rondo Energy Announces World's Highest Temperature Thermal Energy Storage"
-          }
-        }
-      ]
-    },
-    "tech:logistics-control-tower-platforms-5a0df4b0-2e6f-4d1f-a5b0-5c3037af1b2d": {
-      "level": 7,
-      "explainer": "logistics-control-tower-platforms",
-      "explainer_text": {
-        "headline": "A control tower merges siloed logistics data and flags potential disruptions before teams have to react.",
-        "caption": "Teams can focus on the critical exceptions, which speeds up resolution and reduces costly delays."
-      },
-      "description": [
-        "Logistics control tower platforms act as central command centers for global supply chains, integrating data from various sources like TMS, ERP, WMS, and IoT sensors. This aggregation provides a unified, real-time view of operations across different carriers, modes, and regions, moving beyond siloed traditional systems.",
-        "The core value lies in shifting from reactive to proactive management. By analyzing historical data and external factors, these platforms offer predictive ETAs and automatically flag potential disruptions. This exception-based approach allows teams to focus on critical issues, accelerating problem resolution and reducing costly delays. Enhanced visibility and responsiveness are crucial for industries with just-in-time or perishable goods, leading to lower inventory costs and improved customer satisfaction.",
-        "Major logistics providers and enterprise shippers widely adopt these platforms for managing complex, global networks. They have proven essential during supply chain volatility, enabling rapid rerouting and inventory reallocation. Future developments include carbon tracking, autonomous decision-making for routine exceptions, and blockchain integration, positioning control towers as intelligent orchestration layers for more resilient and responsive supply chains."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "2003",
-          "event": "Exel puts its Logistic Control Tower (LCT) into operation on the Parcelhouse/IBM Control Tower Solution. The LCT lets Exel manage multiple providers from one hub with real-time red-flagging of deviations. Implementation began in 2003, and Alfa Laval was the first Exel customer served by it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.logisticsmanager.com/348-ground-control/",
-            "title": "Ground control"
-          }
-        }
-      ]
-    },
-    "tech:green-hydrogen-production-51d9de49-6fd7-45a8-ade6-230f8277a5c1": {
-      "level": 7,
-      "explainer": "green-hydrogen-production",
-      "explainer_text": {
-        "headline": "Renewable electricity splits water into hydrogen and oxygen in an electrolyser.",
-        "caption": "The hydrogen carries no fossil carbon, and ports can ship it as liquid hydrogen or ammonia."
-      },
-      "description": [
-        "Green hydrogen is produced by using renewable electricity to split water into hydrogen through electrolysis. Scaling the process requires affordable renewable power purchase agreements, robust water supplies and Guarantee of Origin certification standards.",
-        "Ports retrofit terminals to export the output as liquid hydrogen or ammonia. In 2025 the World Bank approved US$134 million for port infrastructure at Pecém for a green hydrogen hub. In March 2025 the Casa dos Ventos project at Pecém, developed with TotalEnergies, targeted up to 160,000 t/yr of green hydrogen from 1.2GW of electrolysis and up to 900,000 t/yr of green ammonia. Earlier, in March 2021, Enegix announced a 3.4GW plant to produce more than 600,000 t/yr of green hydrogen.",
-        "In Brazil's northeast, multiple projects planned to make green hydrogen by electrolysis. As of July 2026, Casa dos Ventos led the Pecém projects, which held pre-contracts only. Final investment decisions at Pecém were pending, with most expected at the end of 2026. Decree No. 13.096 of 12 August 2026 regulated the low-carbon hydrogen framework, including PHBC tax credits with a cap of R$18.3 billion."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1891",
-          "event": "Poul la Cour proposed storing wind power as hydrogen and oxygen made by electrolysis of water.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Poul_la_Cour",
-            "title": "Poul la Cour"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1895",
-          "event": "Wind-turbine-driven electrolysis at Askov Folk High School produced hydrogen and oxygen stored in a gas tank and used to light the school, 1895 to 1902.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Poul_la_Cour",
-            "title": "Poul la Cour"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2004-07",
-          "event": "Utsira wind-hydrogen demonstration: two 600 kW wind turbines feeding a 48 kW electrolyser (10 Nm3/h) with hydrogen storage, inaugurated in summer 2004.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.equinor.com/news/archive/2004/04/15/FACTS",
-            "title": "Key information on the Utsira project"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2022-12-15",
-          "event": "EDP Brasil produced its first green hydrogen at its Pecém pilot plant, with a 3 MW solar plant feeding a 250 Nm3/h electrolyser.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://edp.com/en/europe/portugal/media/news/edp-produces-first-green-hydrogen-molecule-brazil",
-            "title": "EDP produces first green hydrogen molecule in Brazil"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2026-04-15",
-          "event": "White Martins opened its 5 MW Jacareí green hydrogen plant (alkaline electrolyser, wind and solar power) and sells about 800 t/yr to industrial customers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cnnbrasil.com.br/infra/white-martins-lanca-primeira-planta-de-hidrogenio-verde-do-sudeste/",
-            "title": "White Martins lança primeira planta de hidrogênio verde do Sudeste"
-          }
-        }
-      ]
-    },
-    "tech:integrated-counter-uas-detection-and-defeat-systems-7548b5f7-af5a-4fe4-88fc-6ca554ae7eb9": {
-      "level": 8,
-      "explainer": "integrated-counter-uas-detection-and-defeat-systems",
-      "explainer_text": {
-        "headline": "Radar, radio and optical sensors track one drone, then the system jams it or destroys it.",
-        "caption": "Operators can answer hostile drones in layers, with jamming or cyber means as soft-kill and lasers or interceptors as hard-kill."
-      },
-      "description": [
-        "Israel has developed integrated counter-UAS (C-UAS) systems that combine radar, RF detection, electro-optical tracking, and kinetic/electronic defeat methods. Companies like Rafael and Elbit offer solutions that detect, track, classify, and neutralize hostile drones. These systems have been refined through extensive operational use against threats originating from Gaza, Lebanon, and Iran, including weaponized commercial drones used for surveillance or attack.",
-        "The multi-layered approach leverages AI for threat classification and prioritization, employing both soft-kill (jamming, cyber) and hard-kill (laser, interceptor) mechanisms to counter the asymmetric threat posed by cheap, proliferating drones. This dual advantage, stemming from Israel's position as both a leading drone manufacturer and a frontline defender, provides unique insights into drone warfare.",
-        "The global market for counter-drone technology is expanding rapidly, driven by the widespread use of drones in recent conflicts. Israel's C-UAS solutions are experiencing surging export demand from nations facing similar asymmetric drone threats, indicating a mature and operationally validated technology."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "2015-10",
-          "event": "IAI's ELTA unveiled Drone Guard at ADEX Seoul. It combines adapted 3-D radars, EO sensors and electronic-attack jamming. IAI said it had begun demonstrating it to potential customers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.upi.com/Defense-News/2015/10/23/New-Israeli-anti-drone-counter-measure-makes-debut/4461445628183/",
-            "title": "New Israeli anti-drone counter-measure makes debut"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-08",
-          "event": "The UK Ministry of Defence selected Rafael's Drone Dome and ordered six systems (about $20m). The UK is Rafael's first customer for the system.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.globes.co.il/en/article-1001250393",
-            "title": "Rafael to sell 6 anti-drone systems to UK"
-          }
-        }
-      ]
-    },
-    "tech:industrial-carbon-capture-utilization-and-storage-ccus-b4571c02-3eae-4a98-8ee6-6692dc7395e1": {
-      "level": 7,
-      "explainer": "carbon-capture-utilisation-and-storage",
-      "explainer_text": {
-        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
-        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
-      },
-      "description": [
-        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
-        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
-        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1977-03",
-          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
-            "title": "1977: Cesare Marchetti coins term geoengineering"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2007",
-          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
-          "confidence": "low",
-          "source": {
-            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
-            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009",
-          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
-            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
-          }
-        }
-      ]
-    },
-    "tech:industrial-carbon-capture-and-utilization-ccus-fde952b4-8bab-4b7b-9749-040853d2b762": {
-      "level": 7,
-      "explainer": "carbon-capture-utilisation-and-storage",
-      "explainer_text": {
-        "headline": "Captured CO₂ goes deep into a depleted oil reservoir, where it helps recover oil and is stored.",
-        "caption": "This can keep carbon from large emitters out of the air, but cost, infrastructure and policy still limit wider use."
-      },
-      "description": [
-        "Industrial carbon capture, utilization, and storage (CCUS) involves capturing CO2 emissions from industrial processes, such as those in power plants, steel mills, and cement factories, and then either storing it underground or utilizing it for applications like enhanced oil recovery, chemical production, or building materials.",
-        "In Korea, companies like POSCO are actively developing CCUS technologies. POSCO's Pohang Works has been working on capturing CO2 from steelmaking exhaust and re-injecting it into coke ovens as a heat source. Beyond domestic applications, POSCO is exploring international collaborations, such as evaluating clean ammonia production with US-based CF Industries using captured CO2.",
-        "The implementation of Korea's Emissions Trading System (K-ETS) since 2015 has spurred industrial groups to develop CCUS business strategies. KNOC has been involved in building CCUS infrastructure. However, as of 2026, many of these initiatives are still in their early stages, with specific capture technologies under development and collaboration agreements focused on evaluation rather than full-scale deployment."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1977-03",
-          "event": "Cesare Marchetti proposed a fossil-fuel cycle in which CO2 is collected at conversion points and disposed of by injection into sinking deep-ocean currents.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://weathermodificationhistory.com/1977-cesare-marchetti-coins-term-geoengineering/index.html",
-            "title": "1977: Cesare Marchetti coins term geoengineering"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2007",
-          "event": "Huaneng's Gaobeidian coal-fired cogeneration plant in Beijing captured CO2 on a side stream, China's first coal-plant capture demonstration (small scale, CO2 used in food and drink).",
-          "confidence": "low",
-          "source": {
-            "url": "https://ieaghg.org/insights/leta-ciab-report-china-ccus/",
-            "title": "LETA/CIAB Report: China's Impressive Strides Towards CCUS"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009",
-          "event": "PetroChina's Jilin oilfield CO2-EOR project, China's first, began operating with CO2 from a natural gas processing plant.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://sequestration.mit.edu/tools/projects/jilin.html",
-            "title": "Jilin Fact Sheet: Carbon Dioxide Capture and Storage Project"
           }
         }
       ]
@@ -9196,170 +9693,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-416"
-        }
-      ]
-    },
-    "tech:offshore-wind-energy-development-cc938eca-45e7-4e28-a3b9-637a45e75390": {
-      "level": 9,
-      "explainer": "offshore-wind-energy",
-      "explainer_text": {
-        "headline": "A floating base lets a wind turbine work in deeper water.",
-        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
-      },
-      "description": [
-        "Offshore wind energy generates electricity from turbines installed at sea, and floating wind technology is still nascent globally as of 2026. The Goto floating wind farm off Nagasaki is one of the world's first commercial-scale floating wind projects.",
-        "The resource is large: the Philippines has assessed offshore wind potential of 178 GW as of 2026, and Japan targets 30-45 GW of offshore wind by 2040. Japan's offshore wind deployment still lags far behind the UK, China and Northern Europe.",
-        "By mid-2026 the Philippine DOE had awarded 92 to 95 offshore wind service contracts, over 68 GW, all still in development. First commercial operations in the Philippines are targeted for 2028-2030, and major players include Copenhagen Infrastructure Partners and ACEN. The country lacks port facilities for offshore wind at scale. In Japan, areas were designated as promotion zones under the 2019 Renewable Energy Sea Area Use Act. On 27 August 2025 Mitsubishi withdrew from 1.76 GW of Round 1 projects in Akita and Chiba, and the government plans to re-auction them."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1972",
-          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6046094",
-            "title": "Power from the ocean winds"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1990",
-          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
-            "title": "List of offshore wind farms in Sweden"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1991",
-          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
-          "confidence": "high",
-          "source": {
-            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
-            "title": "The world's first offshore wind farm is retiring"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-12-11",
-          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
-            "title": "Horns Rev Offshore Wind Farm"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2010-12",
-          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
-          "confidence": "high",
-          "source": {
-            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
-            "title": "European Offshore Wind Power Market Increases by 51%"
-          }
-        }
-      ]
-    },
-    "tech:offshore-wind-energy-development-fd3d86bb-1aa2-4d30-b739-44daec9c3d1a": {
-      "level": 9,
-      "explainer": "offshore-wind-energy",
-      "explainer_text": {
-        "headline": "A floating base lets a wind turbine work in deeper water.",
-        "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
-      },
-      "description": [
-        "Offshore wind energy generates electricity from turbines installed at sea, and floating wind technology is still nascent globally as of 2026. The Goto floating wind farm off Nagasaki is one of the world's first commercial-scale floating wind projects.",
-        "The resource is large: the Philippines has assessed offshore wind potential of 178 GW as of 2026, and Japan targets 30-45 GW of offshore wind by 2040. Japan's offshore wind deployment still lags far behind the UK, China and Northern Europe.",
-        "By mid-2026 the Philippine DOE had awarded 92 to 95 offshore wind service contracts, over 68 GW, all still in development. First commercial operations in the Philippines are targeted for 2028-2030, and major players include Copenhagen Infrastructure Partners and ACEN. The country lacks port facilities for offshore wind at scale. In Japan, areas were designated as promotion zones under the 2019 Renewable Energy Sea Area Use Act. On 27 August 2025 Mitsubishi withdrew from 1.76 GW of Round 1 projects in Akita and Chiba, and the government plans to re-auction them."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1972",
-          "event": "William E. Heronemus (UMass Amherst) proposed a large offshore wind power system of megawatt-scale turbines moored on the US Atlantic continental shelf.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6046094",
-            "title": "Power from the ocean winds"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1990",
-          "event": "A single 220 kW Wind World W25 turbine (Svante 1) was installed in the sea at Nogersund, Sweden, the first offshore wind turbine, ahead of any offshore farm.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Sweden",
-            "title": "List of offshore wind farms in Sweden"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1991",
-          "event": "Elkraft/SEAS put Vindeby, 11 Bonus 450 kW turbines off Lolland, into grid operation as a test of offshore wind's viability; it ran 25 years.",
-          "confidence": "high",
-          "source": {
-            "url": "https://orsted.com/en/media/news/2017/03/the-worlds-first-offshore-wind-farm-is-retiring",
-            "title": "The world's first offshore wind farm is retiring"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-12-11",
-          "event": "Elsam completed Horns Rev 1, 80 Vestas V80 2 MW turbines (160 MW) in the North Sea, the world's first large-scale offshore wind farm.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Horns_Rev_Offshore_Wind_Farm",
-            "title": "Horns Rev Offshore Wind Farm"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2010-12",
-          "event": "EWEA statistics show offshore wind in routine use in Europe at end of 2010: 1,136 grid-connected turbines, 2,946 MW in 45 wind farms in nine countries, with 883 MW added that year.",
-          "confidence": "high",
-          "source": {
-            "url": "https://maritime-executive.com/article/european-offshore-wind-power-market-increases-51",
-            "title": "European Offshore Wind Power Market Increases by 51%"
-          }
-        }
-      ]
-    },
-    "tech:green-ammonia-for-export-and-shipping-fuel-5f0f5092-ab9f-4604-af18-41094a0a9ddc": {
-      "level": 6,
-      "explainer": "green-ammonia-for-export-and-shipping-fuel",
-      "explainer_text": {
-        "headline": "Green ammonia is being developed to give ammonia two new jobs: carrying hydrogen exports and fuelling ships.",
-        "caption": "Existing ammonia transport gives it a base, but Australian efforts are still early and global rules for net-zero shipping fuels keep being deferred."
-      },
-      "description": [
-        "Green ammonia is being developed for dual purposes: as a carrier for hydrogen exports and as a fuel for maritime shipping. The existing global infrastructure for ammonia transport provides a foundation for its use in these applications. As of late 2026, several Australian initiatives are focused on producing green ammonia for export markets, particularly to Japan and Korea, supported by Australia's Guarantee of Origin scheme.",
-        "Despite these developments, the technology's adoption remains in the project stage. For instance, a significant project anticipated final investment decisions in 2027, with construction planned for 2028. A key impediment to broader deployment is the slow pace of international regulatory alignment. Decisions on frameworks for net-zero shipping fuels have been repeatedly deferred by the International Maritime Organization (IMO), with discussions set to continue into 2027, highlighting the challenges in establishing a clear regulatory path for green ammonia as a shipping fuel."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1976-04",
-          "event": "An APL-linked report described ocean thermal plant-ships making ammonia at sea from renewable power for delivery to the US.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/biblio/7294627",
-            "title": "Maritime and construction aspects of ocean thermal energy conversion (OTEC) plant ships: detailed report"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2013",
-          "event": "The University of Minnesota's West Central Research and Outreach Center brought online a wind-powered ammonia pilot plant using electrolytic hydrogen (built for fertiliser).",
-          "confidence": "low",
-          "source": {
-            "url": "https://issues.org/wind-ammonia-minnesota-kagan-reese/",
-            "title": "Harvesting Minnesota's Wind Twice"
-          }
         }
       ]
     }
